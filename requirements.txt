@@ -1,0 +1,9 @@
+# On the RTX 4060 PC install the CUDA build of torch first (see README.md).
+torch
+sentence-transformers>=3.0
+rank-bm25
+beautifulsoup4
+lxml
+numpy
+mcp>=2
+pytest
