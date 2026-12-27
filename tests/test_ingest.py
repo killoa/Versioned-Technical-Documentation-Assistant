@@ -1,4 +1,3 @@
-"""Chunking, metadata and incremental updates."""
 import json
 
 import config

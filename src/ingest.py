@@ -1,14 +1,3 @@
-"""Turn the official HTML docs into searchable chunks, and keep them up to date.
-
-    python src/ingest.py            build the index, or update it after pages change
-    python src/ingest.py --stats    show what is in the index
-
-Updates are incremental at two levels:
-  1. a page whose HTML has not changed is not parsed again;
-  2. a chunk whose text has not changed is not embedded again (even if it moved, or if
-     the same text appears in both versions).
-Chunks that disappeared from a page are deleted.
-"""
 from __future__ import annotations
 
 import argparse
@@ -376,7 +365,7 @@ def print_stats() -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description="Build the search index, or update it after pages change.")
     parser.add_argument("--stats", action="store_true", help="only show what is in the index")
     if not parser.parse_args().stats:
         start = time.time()

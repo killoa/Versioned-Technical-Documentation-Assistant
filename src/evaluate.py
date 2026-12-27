@@ -1,16 +1,3 @@
-"""Score every retrieval setup on the same 60 questions.
-
-    python src/evaluate.py              score all systems and print the tables
-    python src/evaluate.py --failures   also list the questions the final system gets wrong
-
-A passage counts as correct when it comes from a labelled section of the right version AND
-contains the quote that answers the question. So a chunk from the right page that does not
-hold the answer is still a miss.
-
-Recall@k = share of questions with at least one correct passage in the top k. (Labels are
-           alternative answers, so finding one is enough. Some papers call this Hit@k.)
-MRR@10   = average of 1/rank of the first correct passage, 0 when it is not in the top 10.
-"""
 from __future__ import annotations
 
 import argparse
@@ -177,7 +164,7 @@ def report(results: dict, questions: list[dict]) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description="Score every retrieval setup on the evaluation questions.")
     parser.add_argument("--failures", action="store_true", help="show questions the last system misses")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")

@@ -1,0 +1,213 @@
+{"uid": "3.13|faq/library|how-do-i-delete-a-file-and-other-file-questions|0", "question": "What is the function for removing a single file from disk, and how do I remove an empty folder?"}
+{"uid": "3.13|faq/programming|my-class-defines-del-but-it-is-not-called-when-i-delete-the-object|0", "question": "Why isn't my object's destructor running after I use del on it?"}
+{"uid": "3.13|installing/index|installing-into-the-system-python-on-linux|0", "question": "Is it safe to pip install into the Python that came with my Linux distro?"}
+{"uid": "3.13|library/asyncio-dev|detect-never-retrieved-exceptions|0", "question": "asyncio logged \"Future exception was never retrieved\", what does it mean?"}
+{"uid": "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0", "question": "What error do I get when I set a result on a Future that already has one?"}
+{"uid": "3.13|library/asyncio-queue|asyncio.Queue|0", "question": "Create an async queue that blocks producers once it holds a certain number of items"}
+{"uid": "3.13|library/asyncio-runner|asyncio.Runner.run|0", "question": "Run several coroutines in the same event loop with one Runner object"}
+{"uid": "3.13|library/asyncio-stream|asyncio.open_connection|0", "question": "Open a TCP client connection with asyncio and get a reader and writer"}
+{"uid": "3.13|library/asyncio-subprocess|asyncio.subprocess.Process.send_signal|0", "question": "How do I send SIGTERM to a process started with asyncio?"}
+{"uid": "3.13|library/asyncio-sync|asyncio.Semaphore|0", "question": "Limit how many coroutines may use a resource at once"}
+{"uid": "3.13|library/asyncio-task|asyncio.timeout_at|0", "question": "Use an absolute deadline rather than a delay for an async timeout"}
+{"uid": "3.13|library/dataclasses|post-init-processing|0", "question": "My dataclass parent has its own __init__ and it is not being called"}
+{"uid": "3.13|library/datetime|examples-of-usage-datetime|6", "question": "Example of a custom tzinfo class whose UTC offset changed at some point in history"}
+{"uid": "3.13|library/exceptions|ModuleNotFoundError|0", "question": "Which exception means a list index is out of range?"}
+{"uid": "3.13|library/importlib.metadata|entry-points|2", "question": "entry_points() no longer returns a dict, when did that change?"}
+{"uid": "3.13|library/json|cmdoption-json.tool-arg-infile|0", "question": "Validate a JSON file from the shell"}
+{"uid": "3.13|library/logging|logging.getLogRecordFactory|0", "question": "How can I get the callable that builds log records?"}
+{"uid": "3.13|library/pathlib|pathlib.Path.is_dir|0", "question": "Check whether a path is a folder"}
+{"uid": "3.13|library/shutil|shutil.get_archive_formats|0", "question": "Which archive types can shutil create out of the box?"}
+{"uid": "3.13|library/sqlite3|sqlite3.DatabaseError|0", "question": "What is the base class of the sqlite errors about the database itself?"}
+{"uid": "3.13|library/subprocess|subprocess.DEVNULL|0", "question": "Throw away the output of a child process"}
+{"uid": "3.13|library/tomllib|module-tomllib|0", "question": "Can the standard library write TOML files?"}
+{"uid": "3.13|library/typing|typing.Annotated|0", "question": "Attach custom metadata to a type hint"}
+{"uid": "3.13|library/venv|venv.EnvBuilder.ensure_directories|0", "question": "Which EnvBuilder method makes the folders of a new environment?"}
+{"uid": "3.13|library/zoneinfo|zoneinfo.reset_tzpath|0", "question": "Change the time zone search path back to its default while the program is running"}
+{"uid": "3.13|tutorial/errors|raising-exceptions|0", "question": "How do I trigger an exception myself?"}
+{"uid": "3.13|tutorial/venv|introduction|0", "question": "Why should each project have its own set of installed packages?"}
+{"uid": "3.13|whatsnew/3.10|nameerrors|0", "question": "Does Python suggest a similar variable name when I make a typo?"}
+{"uid": "3.13|whatsnew/3.12|pep-701-syntactic-formalization-of-f-strings|3", "question": "Can I use a backslash or the same quotes inside an f-string expression now?"}
+{"uid": "3.13|whatsnew/3.13|pdb|0", "question": "breakpoint() now stops on a different line than before, is that intended?"}
+{"uid": "3.9|faq/programming|i-try-to-use-spam-and-i-get-an-error-about-someclassname-spam|0", "question": "Why does accessing a double underscore attribute from outside the class raise AttributeError?"}
+{"uid": "3.9|installing/index|installing-python-modules|0", "question": "Where can I find the documentation on installing third-party modules?"}
+{"uid": "3.9|library/asyncio-dev|concurrency-and-multithreading|0", "question": "Schedule a callback on the event loop from another OS thread"}
+{"uid": "3.9|library/asyncio-exceptions|asyncio.CancelledError|0", "question": "Should I swallow the exception that is raised when a task gets cancelled?"}
+{"uid": "3.9|library/asyncio-queue|examples|2", "question": "Worker pool example that shares jobs between coroutines through a queue"}
+{"uid": "3.9|library/asyncio-stream|streams|0", "question": "Simple TCP echo client with async and await"}
+{"uid": "3.9|library/asyncio-subprocess|asyncio.subprocess.STDOUT|0", "question": "Merge stderr into stdout for an asyncio subprocess"}
+{"uid": "3.9|library/asyncio-sync|asyncio.Condition.wait_for|0", "question": "Block a coroutine until a condition's predicate returns true"}
+{"uid": "3.9|library/asyncio-task|asyncio.Task.cancel|1", "question": "Example of catching the cancellation inside a coroutine and doing cleanup"}
+{"uid": "3.9|library/cgi|testing-your-cgi-script|0", "question": "My CGI script works in the terminal but not on the web server"}
+{"uid": "3.9|library/dataclasses|dataclasses.make_dataclass|0", "question": "Create a dataclass dynamically from a list of field names"}
+{"uid": "3.9|library/distutils|module-distutils|0", "question": "What is the distutils package for?"}
+{"uid": "3.9|library/exceptions|UnicodeError.encoding|0", "question": "Find out at which position decoding a string failed"}
+{"uid": "3.9|library/imp|imp.acquire_lock|0", "question": "Lock the import machinery in an import hook"}
+{"uid": "3.9|library/importlib.metadata|extending-the-search-algorithm|1", "question": "Support package metadata that is not stored on the file system"}
+{"uid": "3.9|library/json|json.JSONDecoder|0", "question": "Which Python types do JSON arrays, objects and numbers become?"}
+{"uid": "3.9|library/logging|logging.Logger.debug|3", "question": "Add my own fields such as the client IP to every log line"}
+{"uid": "3.9|library/pathlib|pathlib.Path.touch|0", "question": "Create an empty file, or update its modification time if it is there already"}
+{"uid": "3.9|library/shutil|copytree-example|0", "question": "Skip certain file patterns while copying a directory tree"}
+{"uid": "3.9|library/sqlite3|sqlite3.Connection.set_trace_callback|0", "question": "Print every SQL statement that sqlite actually runs"}
+{"uid": "3.9|library/subprocess|subprocess.CalledProcessError.returncode|0", "question": "How do I see the exit status and output of the command that failed?"}
+{"uid": "3.9|library/typing|typing.AnyStr|0", "question": "Type hint for a function that takes two arguments that must both be str or both be bytes"}
+{"uid": "3.9|library/venv|an-example-of-extending-envbuilder|1", "question": "Sample subclass that puts pip into the environment it creates"}
+{"uid": "3.9|library/zoneinfo|runtime-configuration|0", "question": "Point zoneinfo at another directory in a unit test"}
+{"uid": "3.9|tutorial/errors|handling-exceptions|4", "question": "Get the error message and arguments out of a caught exception"}
+{"uid": "3.9|tutorial/venv|creating-virtual-environments|1", "question": "How do I activate a virtual environment in the fish shell?"}
+{"uid": "3.9|whatsnew/3.9|hashlib|0", "question": "Are SHA3 hashes taken from OpenSSL?"}
+{"uid": "3.13|faq/programming|how-do-you-remove-multiple-items-from-a-list|0", "question": "Delete all list elements matching a condition efficiently"}
+{"uid": "3.13|installing/index|installing-binary-extensions|0", "question": "Do I need a compiler to install packages with C extensions?"}
+{"uid": "3.13|library/asyncio-dev|debug-mode|0", "question": "Turn on asyncio's debug mode"}
+{"uid": "3.13|library/asyncio-queue|asyncio.Queue.get|0", "question": "What happens when I take an item from an empty asyncio queue?"}
+{"uid": "3.13|library/asyncio-runner|asyncio.Runner|0", "question": "Call multiple top-level async functions that share one loop and context"}
+{"uid": "3.13|library/asyncio-stream|tcp-echo-server-using-streams|0", "question": "Minimal asyncio TCP server that sends back what it receives"}
+{"uid": "3.13|library/asyncio-subprocess|subprocesses|0", "question": "Run a shell command from async code and collect its output"}
+{"uid": "3.13|library/asyncio-sync|asyncio.Condition.wait|0", "question": "RuntimeError when waiting on an asyncio Condition without holding the lock"}
+{"uid": "3.13|library/asyncio-task|asyncio.Task.uncancel|0", "question": "How does structured concurrency code undo a cancellation request on a task?"}
+{"uid": "3.13|library/dataclasses|dataclasses.asdict|0", "question": "Turn a dataclass instance into a dictionary, including nested ones"}
+{"uid": "3.13|library/datetime|datetime-objects|0", "question": "What arguments does the datetime constructor take?"}
+{"uid": "3.13|library/exceptions|UnicodeError|0", "question": "Which attributes tell me the bad characters in a Unicode encode error?"}
+{"uid": "3.13|library/importlib.metadata|distributions|0", "question": "Get a Distribution object for an installed package"}
+{"uid": "3.13|library/json|implementation-limitations|0", "question": "Is there a maximum nesting depth or size for JSON documents?"}
+{"uid": "3.13|library/logging|logging.exception|0", "question": "Log the traceback inside an except block"}
+{"uid": "3.13|library/pathlib|pathlib.Path.read_bytes|0", "question": "Read a whole binary file with pathlib"}
+{"uid": "3.13|library/shutil|shutil.move|0", "question": "Move a folder into another existing folder"}
+{"uid": "3.13|library/sqlite3|sqlite3.Cursor.fetchone|0", "question": "Get a single row from a query"}
+{"uid": "3.13|library/subprocess|using-the-subprocess-module|0", "question": "Should I use run() or Popen?"}
+{"uid": "3.13|library/tomllib|tomllib.loads|0", "question": "Parse TOML that I already have in a string"}
+{"uid": "3.13|library/typing|typing.assert_never|0", "question": "Let the type checker confirm that I handled every case of a match statement"}
+{"uid": "3.13|library/venv|venv.EnvBuilder.create|0", "question": "Create a virtual environment from Python code with a builder object"}
+{"uid": "3.13|library/zoneinfo|string-representations|0", "question": "What do I get when I convert a ZoneInfo to a string?"}
+{"uid": "3.13|tutorial/errors|defining-clean-up-actions|2", "question": "In which order do else and finally run in a try statement?"}
+{"uid": "3.13|whatsnew/3.10|contextlib|0", "question": "Make sure an async generator gets closed properly"}
+{"uid": "3.13|whatsnew/3.11|pep-659-specializing-adaptive-interpreter|0", "question": "How does the interpreter get faster on code that always sees the same types?"}
+{"uid": "3.13|whatsnew/3.12|changes-in-the-python-api|2", "question": "Is cached_property still thread-safe?"}
+{"uid": "3.9|distutils/introduction|an-introduction-to-distutils|0", "question": "Is the distutils manual still maintained?"}
+{"uid": "3.9|installing/index|key-terms|1", "question": "What is the difference between pip, venv and distutils?"}
+{"uid": "3.9|library/asyncio-queue|asyncio.Queue.join|0", "question": "Wait until every queued item has been processed"}
+{"uid": "3.9|library/asyncio-stream|asyncio.start_unix_server|0", "question": "Listen on a Unix domain socket with asyncio"}
+{"uid": "3.9|library/asyncio-subprocess|asyncio.subprocess.Process|0", "question": "How is asyncio's Process class different from Popen?"}
+{"uid": "3.9|library/asyncio-sync|asyncio.Semaphore.acquire|0", "question": "Check if a semaphore is currently exhausted"}
+{"uid": "3.9|library/asyncio-task|asyncio.sleep|0", "question": "Yield control to the event loop without really waiting"}
+{"uid": "3.9|library/cgi|debugging-cgi-scripts|1", "question": "I get a 404 when I open my CGI script in the browser"}
+{"uid": "3.9|library/dataclasses|dataclasses.replace|0", "question": "Copy a dataclass instance with one field changed"}
+{"uid": "3.9|library/datetime|datetime.tzinfo.fromutc|0", "question": "Which method converts a UTC datetime to local time inside a tzinfo subclass?"}
+{"uid": "3.9|library/exceptions|RecursionError|0", "question": "What is raised when a function calls itself too many times?"}
+{"uid": "3.9|library/imp|imp.load_module|0", "question": "Load a module from an already opened file object"}
+{"uid": "3.9|library/importlib.metadata|distribution-files|0", "question": "List all files that a package installed"}
+{"uid": "3.9|library/json|module-json.tool|0", "question": "Pretty-print JSON on the command line"}
+{"uid": "3.9|library/logging|logging.shutdown|0", "question": "Flush all log handlers when the program ends"}
+{"uid": "3.9|library/pathlib|pathlib.Path.rglob|0", "question": "Find every .py file below a folder, including subfolders"}
+{"uid": "3.9|library/shutil|shutil.disk_usage|0", "question": "How much free space is left on my drive?"}
+{"uid": "3.9|library/sqlite3|sqlite3.Connection.isolation_level|0", "question": "Switch a sqlite connection to autocommit"}
+{"uid": "3.9|library/subprocess|converting-an-argument-sequence-to-a-string-on-windows|0", "question": "How are arguments quoted when starting a process on Windows?"}
+{"uid": "3.9|library/typing|relevant-peps|0", "question": "Which PEP introduced Protocols and which one introduced TypedDict?"}
+{"uid": "3.9|library/venv|venv.create|0", "question": "One function call that makes a new virtual environment"}
+{"uid": "3.9|library/zoneinfo|pickle-serialization|0", "question": "TypeError when I pickle a time zone loaded from a file"}
+{"uid": "3.9|tutorial/errors|user-defined-exceptions|0", "question": "How do I make my own exception type?"}
+{"uid": "3.9|whatsnew/3.9|optimizations|2", "question": "How much faster is reading a local variable than a global one?"}
+{"uid": "3.13|installing/index|basic-usage|1", "question": "Where is the tool for creating isolated environments documented?"}
+{"uid": "3.13|library/asyncio-dev|logging|0", "question": "Make asyncio's own log output less chatty"}
+{"uid": "3.13|library/asyncio-queue|queues|0", "question": "Do asyncio queue methods accept a timeout?"}
+{"uid": "3.13|library/asyncio-runner|runners|0", "question": "What are the high-level functions to start asyncio code?"}
+{"uid": "3.13|library/asyncio-stream|asyncio.StreamWriter|0", "question": "Can I instantiate StreamWriter myself?"}
+{"uid": "3.13|library/asyncio-subprocess|examples|0", "question": "Read the first line a subprocess prints using asyncio"}
+{"uid": "3.13|library/asyncio-sync|asyncio.Condition.notify|0", "question": "Wake just one of the tasks waiting on a condition"}
+{"uid": "3.13|library/asyncio-task|asyncio.all_tasks|0", "question": "List all tasks that are still running in the loop"}
+{"uid": "3.13|library/dataclasses|module-dataclasses|0", "question": "What does the dataclass decorator generate for me?"}
+{"uid": "3.13|library/datetime|strftime-and-strptime-format-codes|2", "question": "Which strftime code gives AM or PM?"}
+{"uid": "3.13|library/exceptions|TypeError|0", "question": "What exception should my function raise if it gets an argument of the wrong type?"}
+{"uid": "3.13|library/importlib.metadata|distribution-discovery|0", "question": "Where does importlib.metadata look for installed packages?"}
+{"uid": "3.13|library/json|character-encodings|1", "question": "How does the json module treat unpaired surrogate characters?"}
+{"uid": "3.13|library/logging|logging.Logger.error|0", "question": "Log a message with a numeric level I choose"}
+{"uid": "3.13|library/pathlib|pathlib.PurePath.with_suffix|0", "question": "Change the extension of a file name"}
+{"uid": "3.13|library/shutil|platform-dependent-efficient-copy-operations|0", "question": "Why is copying files faster since Python 3.8?"}
+{"uid": "3.13|library/sqlite3|sqlite3.Blob.seek|0", "question": "Jump to an offset inside an open sqlite blob"}
+{"uid": "3.13|library/subprocess|subprocess.CompletedProcess.args|0", "question": "What does a negative return code from subprocess mean?"}
+{"uid": "3.13|library/tomllib|conversion-table|0", "question": "Which Python type does a TOML date-time turn into?"}
+{"uid": "3.13|library/typing|annotating-tuples|2", "question": "Annotate a tuple of any length that holds only ints"}
+{"uid": "3.13|library/zoneinfo|zoneinfo.ZoneInfo.no_cache|0", "question": "Bypass the ZoneInfo cache to get a fresh object"}
+{"uid": "3.13|tutorial/errors|errors-and-exceptions|0", "question": "What is the difference between a syntax error and an exception?"}
+{"uid": "3.13|whatsnew/3.10|other-language-changes|1", "question": "Can I use the walrus operator inside a set literal without parentheses?"}
+{"uid": "3.13|whatsnew/3.11|zipfile|0", "question": "Create a directory inside a zip archive"}
+{"uid": "3.13|whatsnew/3.12|pep-688-making-the-buffer-protocol-accessible-in-python|0", "question": "Make a pure Python class support the buffer protocol"}
+{"uid": "3.13|whatsnew/3.13|pathlib|0", "question": "Build a Path from a file:// URI"}
+{"uid": "3.9|distutils/introduction|concepts-terminology|0", "question": "What does a developer have to do to distribute a module with distutils?"}
+{"uid": "3.9|library/asyncio-queue|asyncio.Queue.put|0", "question": "Add an item to an asyncio queue without waiting"}
+{"uid": "3.9|library/asyncio-stream|asyncio.StreamWriter.close|0", "question": "How do I properly close an asyncio stream writer?"}
+{"uid": "3.9|library/asyncio-subprocess|asyncio.create_subprocess_shell|0", "question": "Start a shell command asynchronously with pipes"}
+{"uid": "3.9|library/asyncio-sync|asyncio.Lock.release|0", "question": "RuntimeError when releasing an asyncio lock that is not held"}
+{"uid": "3.9|library/asyncio-task|asyncio.wait|0", "question": "Wait for a group of tasks and find out which are done and which are pending"}
+{"uid": "3.9|library/dataclasses|inheritance|0", "question": "In what order are the fields of a dataclass and its parents arranged?"}
+{"uid": "3.9|library/datetime|timedelta-objects|3", "question": "Divide one time difference by another"}
+{"uid": "3.9|library/exceptions|UnicodeEncodeError|0", "question": "What is the difference between UnicodeEncodeError and UnicodeDecodeError?"}
+{"uid": "3.9|library/imp|imp.find_module|0", "question": "Locate a module on the path without importing it"}
+{"uid": "3.9|library/importlib.metadata|module-importlib.metadata|0", "question": "Is importlib.metadata a stable API?"}
+{"uid": "3.9|library/json|json.JSONDecoder.raw_decode|0", "question": "Parse a JSON value at the start of a string that has extra text after it"}
+{"uid": "3.9|library/logging|logger-objects|0", "question": "Should I create Logger objects directly?"}
+{"uid": "3.9|library/pathlib|pathlib.Path.lchmod|0", "question": "Get information about a symlink itself rather than its target"}
+{"uid": "3.9|library/shutil|rmtree-example|0", "question": "Deleting a folder fails on Windows because some files are read-only"}
+{"uid": "3.9|library/sqlite3|sqlite3.Connection.create_collation|1", "question": "Define my own sort order for a column in sqlite"}
+{"uid": "3.9|library/subprocess|replacing-older-functions-with-the-subprocess-module|0", "question": "Replace os.system and os.popen with something modern"}
+{"uid": "3.9|library/typing|typing.Set|0", "question": "Is typing.Set deprecated in favour of the built-in set?"}
+{"uid": "3.9|library/venv|venv.EnvBuilder.setup_python|0", "question": "How does venv put the Python executable into the environment?"}
+{"uid": "3.9|library/zoneinfo|zoneinfo.ZoneInfo.from_file|0", "question": "Build a time zone object from a TZif file I ship with my app"}
+{"uid": "3.9|tutorial/errors|exception-chaining|1", "question": "Hide the original exception when raising a new one"}
+{"uid": "3.9|whatsnew/3.9|removed|4", "question": "What was taken out of the language in the 3.9 release?"}
+{"uid": "3.13|library/asyncio-queue|asyncio.Queue.task_done|0", "question": "What must a consumer call after it has handled an item from the queue?"}
+{"uid": "3.13|library/asyncio-runner|asyncio.run|1", "question": "Which release added loop_factory to the function that runs the main coroutine?"}
+{"uid": "3.13|library/asyncio-stream|asyncio.StreamWriter.drain|0", "question": "Avoid filling memory when writing a lot of data to an asyncio stream"}
+{"uid": "3.13|library/asyncio-subprocess|asyncio.subprocess.PIPE|0", "question": "Talk to an async child process through its stdin and stdout"}
+{"uid": "3.13|library/asyncio-sync|asyncio.Event.wait|0", "question": "Signal several coroutines that something has happened"}
+{"uid": "3.13|library/asyncio-task|asyncio.run_coroutine_threadsafe|0", "question": "Submit a coroutine from a normal thread and wait for its result"}
+{"uid": "3.13|library/dataclasses|re-ordering-of-keyword-only-parameters-in-init|0", "question": "Why does the generated __init__ of my dataclass have its parameters in a different order than I declared?"}
+{"uid": "3.13|library/datetime|datetime.date|0", "question": "ValueError when creating a date with day 31"}
+{"uid": "3.13|library/exceptions|PythonFinalizationError|0", "question": "Error raised when starting a thread while the interpreter is shutting down"}
+{"uid": "3.13|library/json|module-json|3", "question": "Serialize complex numbers or other special types to JSON"}
+{"uid": "3.13|library/logging|logging.error|0", "question": "Log an error on the root logger"}
+{"uid": "3.13|library/pathlib|pathlib.Path.is_mount|0", "question": "Is this folder a mount point?"}
+{"uid": "3.13|library/shutil|shutil.register_unpack_format|0", "question": "Teach shutil to unpack a new archive type"}
+{"uid": "3.13|library/sqlite3|sqlite3.Connection.backup|1", "question": "Back up a live sqlite database to another file"}
+{"uid": "3.13|library/subprocess|subprocess.CalledProcessError|0", "question": "What does subprocess raise when a command exits with a non-zero status?"}
+{"uid": "3.13|library/typing|typing.dataclass_transform|0", "question": "Tell type checkers that my own decorator behaves like dataclass"}
+{"uid": "3.13|library/venv|how-venvs-work|2", "question": "Can I rely on the VIRTUAL_ENV variable to know if I am in a venv?"}
+{"uid": "3.13|library/zoneinfo|environment-configuration|0", "question": "Set the time zone data path with an environment variable"}
+{"uid": "3.13|tutorial/errors|predefined-clean-up-actions|0", "question": "Why should I open files using a with statement?"}
+{"uid": "3.13|whatsnew/3.10|ssl|1", "question": "TLS 1.0 connections stopped working after upgrading Python"}
+{"uid": "3.13|whatsnew/3.11|hashlib|0", "question": "Compute the hash of a file with one helper function"}
+{"uid": "3.13|whatsnew/3.12|pep-669-low-impact-monitoring-for-cpython|0", "question": "API for writing a low-overhead profiler or debugger"}
+{"uid": "3.13|whatsnew/3.13|typing|0", "question": "Mark a TypedDict key as read-only"}
+{"uid": "3.9|distutils/introduction|distutils-specific-terminology|0", "question": "What is meant by a module distribution and a distribution root?"}
+{"uid": "3.9|library/asyncio-queue|asyncio.Queue.maxsize|0", "question": "Find out whether an asyncio queue is full"}
+{"uid": "3.9|library/asyncio-stream|get-http-headers|0", "question": "Fetch the HTTP headers of a URL with asyncio streams"}
+{"uid": "3.9|library/asyncio-subprocess|creating-subprocesses|0", "question": "Do asyncio subprocesses work on Windows?"}
+{"uid": "3.9|library/asyncio-sync|asyncio.Condition|0", "question": "Combine an event and a lock for coroutines"}
+{"uid": "3.9|library/asyncio-task|asyncio.as_completed|0", "question": "Handle results from several coroutines in the order in which they finish"}
+{"uid": "3.9|library/cgi|cgi.FieldStorage.getfirst|0", "question": "Only take the first value of a form field that was sent more than once"}
+{"uid": "3.9|library/dataclasses|dataclasses.Field|0", "question": "Inspect the name, type and default of a dataclass field at runtime"}
+{"uid": "3.9|library/datetime|determining-if-an-object-is-aware-or-naive|0", "question": "How can I tell if a datetime has time zone information?"}
+{"uid": "3.9|library/exceptions|MemoryError|0", "question": "What happens if Python runs out of memory?"}
+{"uid": "3.9|library/imp|imp.get_suffixes|0", "question": "List the file extensions Python recognises as modules"}
+{"uid": "3.9|library/importlib.metadata|distribution-metadata|0", "question": "Read the author or license of an installed package"}
+{"uid": "3.9|library/json|repeated-names-within-an-object|0", "question": "What happens if a JSON object contains the same key twice?"}
+{"uid": "3.9|library/logging|logging.Handler.__init__|0", "question": "What do I need to know to write my own log handler?"}
+{"uid": "3.9|library/pathlib|pathlib.Path.write_text|0", "question": "Write a string to a file with a single pathlib call"}
+{"uid": "3.9|library/shutil|shutil.rmtree.avoids_symlink_attacks|0", "question": "Is removing a directory tree safe against symlink attacks on my platform?"}
+{"uid": "3.9|library/sqlite3|sqlite3.Connection.create_function|0", "question": "Call a Python function from an SQL statement"}
+{"uid": "3.9|library/subprocess|subprocess.Popen|4", "question": "Control the buffering of the pipes to a child process"}
+{"uid": "3.9|library/typing|typing.cast|0", "question": "Tell the type checker to treat a value as another type without any runtime check"}
+{"uid": "3.9|library/venv|venv.EnvBuilder.install_scripts|0", "question": "Install my own activation scripts into new environments"}
+{"uid": "3.9|library/zoneinfo|zoneinfo.ZoneInfoNotFoundError|0", "question": "ZoneInfoNotFoundError: No time zone found with key"}
+{"uid": "3.9|tutorial/errors|exceptions|1", "question": "How do I read the last line of a traceback?"}
+{"uid": "3.9|whatsnew/3.9|other-language-changes|0", "question": "Relative import beyond the top-level package raises a different error now"}
+{"uid": "3.13|library/asyncio-queue|asyncio.QueueEmpty|0", "question": "What is raised if I call get_nowait on an empty queue?"}
+{"uid": "3.13|library/asyncio-stream|asyncio.start_server|0", "question": "Accept incoming socket connections and handle each client in a coroutine"}
+{"uid": "3.13|library/asyncio-subprocess|asyncio.subprocess.Process.communicate|0", "question": "Send input to an asyncio subprocess and read everything it prints"}
+{"uid": "3.13|library/asyncio-sync|asyncio.Barrier.abort|0", "question": "Release all tasks stuck at a barrier when one of them has to give up"}
+{"uid": "3.13|library/asyncio-task|awaitables|1", "question": "Difference between coroutines, tasks and futures"}
+{"uid": "3.13|library/dataclasses|dataclasses.astuple|0", "question": "Convert a dataclass object to a tuple"}
+{"uid": "3.13|library/datetime|datetime.datetime.replace|0", "question": "Change only the hour of an existing datetime"}
+{"uid": "3.13|library/exceptions|BaseExceptionGroup|0", "question": "When should I use BaseExceptionGroup rather than ExceptionGroup?"}
+{"uid": "3.13|library/importlib.metadata|mapping-import-to-distribution-packages|0", "question": "Which pip package provides a given import name?"}
+{"uid": "3.13|library/json|json.JSONEncoder.default|0", "question": "Subclass the JSON encoder to support my own iterable class"}
+{"uid": "3.13|library/logging|logging.debug|0", "question": "Do module-level logging functions configure the root logger automatically?"}

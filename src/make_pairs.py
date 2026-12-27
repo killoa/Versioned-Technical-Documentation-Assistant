@@ -1,17 +1,3 @@
-"""Build the reranker's training data: questions, each with one right and several wrong passages.
-
-    python src/make_pairs.py
-
-Questions come from three places:
-  synthetic  natural questions written by an LLM (Claude) for sampled passages
-  heading    FAQ headings that already are questions, e.g. "How do I copy a file?"
-  api        simple templates around function and class names
-
-The wrong passages ("hard negatives") are ones our own search ranks highly for that question,
-plus the same section from the wrong Python version.
-
-Nothing the evaluation set touches is used here. See held_out().
-"""
 from __future__ import annotations
 
 import json

@@ -1,8 +1,3 @@
-"""Small MCP client: start the server exactly as .mcp.json says and call all three tools.
-
-    python src/demo_client.py           short output
-    python src/demo_client.py --full    complete tool results
-"""
 import asyncio
 import json
 import sys

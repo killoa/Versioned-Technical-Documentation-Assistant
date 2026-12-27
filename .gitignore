@@ -6,3 +6,4 @@ data/pages/
 data/index/
 data/cache/
 models/
+*.md

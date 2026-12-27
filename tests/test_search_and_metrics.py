@@ -1,4 +1,3 @@
-"""Version filter, ranking, metrics and the evaluation file itself."""
 import json
 
 import pytest

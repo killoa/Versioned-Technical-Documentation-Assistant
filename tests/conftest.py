@@ -1,4 +1,3 @@
-"""A tiny two-version documentation set, indexed with a fake embedding function (no models needed)."""
 import sys
 import zlib
 from pathlib import Path

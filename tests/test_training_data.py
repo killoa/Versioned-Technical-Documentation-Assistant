@@ -1,4 +1,3 @@
-"""Training data must never touch the evaluation set, and wrong passages must really be wrong."""
 import json
 import random
 

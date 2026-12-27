@@ -1,4 +1,3 @@
-"""Settings shared by every script: versions, pages, models and file locations."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -47,6 +46,11 @@ CHUNK_TOKENS = 240      # rough size limit per chunk; both models read at most 5
 MIN_ENTRY_TOKENS = 45   # API entries shorter than this are merged with their neighbours
 RERANK_MAX_LENGTH = 384
 CANDIDATES = 20         # how many fused results the reranker sees
+
+# Local chat model (src/chat.py), served by Ollama on this computer.
+OLLAMA_URL = "http://localhost:11434"
+CHAT_MODEL = "qwen3:4b"
+CHAT_CONTEXT = 8192     # tokens; Ollama's own default is too small for five passages and the question
 
 
 def model_path(hub_id: str) -> str:

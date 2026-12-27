@@ -1,0 +1,2762 @@
+[
+ {
+  "id": "q01",
+  "version": "3.9",
+  "type": "version-diff",
+  "question": "My await sometimes hangs forever. How do I give up on it after a few seconds?",
+  "rank": {
+   "BM25": null,
+   "embeddings": 1,
+   "hybrid": 15,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/exceptions|OverflowError|0",
+    "3.9|library/asyncio-task|coroutines|1",
+    "3.9|library/asyncio-task|coroutines|0"
+   ],
+   "embeddings": [
+    "3.9|library/asyncio-task|asyncio.wait_for|1",
+    "3.9|library/asyncio-task|asyncio.wait_for|0",
+    "3.9|library/asyncio-task|asyncio.Task.cancel|1"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-queue|examples|2",
+    "3.9|library/asyncio-task|asyncio.Task.cancel|1",
+    "3.9|library/asyncio-task|coroutines|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/asyncio-task|asyncio.wait|0",
+    "3.9|library/asyncio-task|coroutines|1",
+    "3.9|library/asyncio-task|asyncio.wait_for|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/asyncio-task|asyncio.wait_for|1",
+    "3.9|library/asyncio-task|asyncio.wait_for|0",
+    "3.9|library/asyncio-task|coroutines|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/asyncio-task|asyncio.wait_for|0",
+    "3.9|library/asyncio-task|asyncio.wait_for|1",
+    "3.9|library/asyncio-task|coroutines|1"
+   ]
+  }
+ },
+ {
+  "id": "q02",
+  "version": "3.13",
+  "type": "version-diff",
+  "question": "My await sometimes hangs forever. How do I give up on it after a few seconds?",
+  "rank": {
+   "BM25": 7,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/exceptions|OverflowError|0",
+    "3.13|library/asyncio-task|coroutines|1",
+    "3.13|library/asyncio-task|coroutines|0"
+   ],
+   "embeddings": [
+    "3.13|library/asyncio-task|asyncio.wait_for|0",
+    "3.13|library/asyncio-task|asyncio.timeout|0",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1"
+   ],
+   "hybrid": [
+    "3.13|library/asyncio-task|asyncio.timeout|0",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1",
+    "3.13|library/asyncio-queue|examples|2"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/asyncio-task|asyncio.wait_for|0",
+    "3.13|library/asyncio-task|coroutines|1",
+    "3.13|library/asyncio-task|asyncio.timeout|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/asyncio-task|asyncio.wait_for|0",
+    "3.13|library/asyncio-task|coroutines|1",
+    "3.13|library/asyncio-task|coroutines|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/asyncio-task|asyncio.wait_for|0",
+    "3.13|library/asyncio-task|coroutines|1",
+    "3.13|library/asyncio-task|asyncio.timeout|0"
+   ]
+  }
+ },
+ {
+  "id": "q03",
+  "version": "3.9",
+  "type": "version-diff",
+  "question": "What is the syntax for annotating a parameter that accepts either an int or a str?",
+  "rank": {
+   "BM25": 4,
+   "embeddings": null,
+   "hybrid": null,
+   "hybrid + original reranker": null,
+   "hybrid + original reranker, version in text": null,
+   "hybrid + fine-tuned reranker": null
+  },
+  "top3": {
+   "BM25": [
+    "3.9|faq/programming|how-do-i-get-int-literal-attribute-instead-of-syntaxerror|0",
+    "3.9|library/sqlite3|sqlite3.register_adapter|0",
+    "3.9|library/typing|typing.TypedDict|1"
+   ],
+   "embeddings": [
+    "3.9|library/typing|module-typing|0",
+    "3.9|faq/programming|how-do-i-get-int-literal-attribute-instead-of-syntaxerror|0",
+    "3.9|library/typing|typing.Annotated|1"
+   ],
+   "hybrid": [
+    "3.9|faq/programming|how-do-i-get-int-literal-attribute-instead-of-syntaxerror|0",
+    "3.9|library/typing|typing.TypedDict|1",
+    "3.9|library/typing|typing.Callable|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/typing|typing.Callable|0",
+    "3.9|library/typing|typing.NamedTuple|1",
+    "3.9|library/typing|typing.Type|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/typing|typing.NamedTuple|1",
+    "3.9|library/typing|typing.Callable|0",
+    "3.9|library/typing|typing.Type|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/typing|typing.Callable|0",
+    "3.9|library/typing|typing.NamedTuple|1",
+    "3.9|library/typing|typing.Type|0"
+   ]
+  }
+ },
+ {
+  "id": "q04",
+  "version": "3.13",
+  "type": "version-diff",
+  "question": "What is the syntax for annotating a parameter that accepts either an int or a str?",
+  "rank": {
+   "BM25": 6,
+   "embeddings": null,
+   "hybrid": null,
+   "hybrid + original reranker": null,
+   "hybrid + original reranker, version in text": null,
+   "hybrid + fine-tuned reranker": null
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/typing|annotating-tuples|0",
+    "3.13|library/typing|annotating-callable-objects|0",
+    "3.13|library/typing|annotating-tuples|1"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|pep-695-type-parameter-syntax|2",
+    "3.13|library/typing|annotating-tuples|1",
+    "3.13|library/typing|annotating-tuples|0"
+   ],
+   "hybrid": [
+    "3.13|library/typing|annotating-tuples|0",
+    "3.13|library/typing|annotating-tuples|1",
+    "3.13|library/typing|annotating-callable-objects|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/typing|annotating-callable-objects|0",
+    "3.13|library/typing|annotating-tuples|0",
+    "3.13|library/typing|annotating-tuples|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/typing|annotating-callable-objects|0",
+    "3.13|library/typing|annotating-tuples|0",
+    "3.13|library/typing|annotating-tuples|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/typing|annotating-callable-objects|0",
+    "3.13|library/typing|annotating-tuples|0",
+    "3.13|library/typing|annotating-tuples|1"
+   ]
+  }
+ },
+ {
+  "id": "q05",
+  "version": "3.9",
+  "type": "version-diff",
+  "question": "How do I give a long type annotation a short reusable name?",
+  "rank": {
+   "BM25": null,
+   "embeddings": null,
+   "hybrid": null,
+   "hybrid + original reranker": null,
+   "hybrid + original reranker, version in text": null,
+   "hybrid + fine-tuned reranker": null
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/typing|typing.TYPE_CHECKING|0",
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|3",
+    "3.9|library/typing|typing.no_type_check_decorator|0"
+   ],
+   "embeddings": [
+    "3.9|library/typing|typing.Annotated|1",
+    "3.9|library/typing|typing.NamedTuple|1",
+    "3.9|library/typing|typing.Annotated|0"
+   ],
+   "hybrid": [
+    "3.9|library/typing|typing.NamedTuple|1",
+    "3.9|library/typing|typing.Annotated|1",
+    "3.9|library/typing|typing.NamedTuple|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/typing|typing.Annotated|1",
+    "3.9|library/typing|typing.Annotated|2",
+    "3.9|library/typing|typing.get_type_hints|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/typing|typing.Annotated|1",
+    "3.9|library/typing|typing.get_type_hints|0",
+    "3.9|library/typing|module-typing|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/typing|typing.Annotated|1",
+    "3.9|library/typing|typing.Annotated|2",
+    "3.9|library/typing|typing.get_type_hints|0"
+   ]
+  }
+ },
+ {
+  "id": "q06",
+  "version": "3.13",
+  "type": "version-diff",
+  "question": "How do I give a long type annotation a short reusable name?",
+  "rank": {
+   "BM25": null,
+   "embeddings": 14,
+   "hybrid": 9,
+   "hybrid + original reranker": 7,
+   "hybrid + original reranker, version in text": 7,
+   "hybrid + fine-tuned reranker": 8
+  },
+  "top3": {
+   "BM25": [
+    "3.13|faq/windows|how-do-i-run-a-python-program-under-windows|3",
+    "3.13|library/typing|typing.Annotated|0",
+    "3.13|library/typing|typing.TypeVar|0"
+   ],
+   "embeddings": [
+    "3.13|library/typing|typing.Annotated|1",
+    "3.13|library/typing|typing.get_type_hints|1",
+    "3.13|library/typing|typing.Annotated|0"
+   ],
+   "hybrid": [
+    "3.13|library/typing|typing.Annotated|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|library/typing|typing.get_type_hints|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/typing|typing.get_type_hints|1",
+    "3.13|library/typing|typing.Annotated|1",
+    "3.13|library/typing|typing.Annotated|2"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/typing|typing.get_type_hints|1",
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Annotated|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/typing|typing.get_type_hints|1",
+    "3.13|library/typing|typing.Annotated|1",
+    "3.13|library/typing|typing.Annotated|2"
+   ]
+  }
+ },
+ {
+  "id": "q07",
+  "version": "3.9",
+  "type": "version-diff",
+  "question": "How do I write my own container class that is generic over its element type?",
+  "rank": {
+   "BM25": 5,
+   "embeddings": 3,
+   "hybrid": 4,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|typing.Collection|0",
+    "3.9|faq/library|how-do-i-parcel-out-work-among-a-bunch-of-worker-threads|0"
+   ],
+   "embeddings": [
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|generics|0",
+    "3.9|library/typing|typing.Generic|0"
+   ],
+   "hybrid": [
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|generics|0",
+    "3.9|library/typing|typing.Collection|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/typing|generics|0",
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|typing.Generic|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/typing|generics|0",
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|user-defined-generic-types|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/typing|generics|0",
+    "3.9|library/typing|typing.Container|0",
+    "3.9|library/typing|user-defined-generic-types|0"
+   ]
+  }
+ },
+ {
+  "id": "q08",
+  "version": "3.13",
+  "type": "version-diff",
+  "question": "How do I write my own container class that is generic over its element type?",
+  "rank": {
+   "BM25": 16,
+   "embeddings": 5,
+   "hybrid": 7,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|generics|0",
+    "3.13|faq/library|how-do-i-parcel-out-work-among-a-bunch-of-worker-threads|0"
+   ],
+   "embeddings": [
+    "3.13|library/typing|generics|0",
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|user-defined-generic-types|5"
+   ],
+   "hybrid": [
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|generics|0",
+    "3.13|library/typing|typing.Collection|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/typing|generics|0",
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|typing.Generic|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/typing|generics|0",
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|typing.Generic|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/typing|generics|0",
+    "3.13|library/typing|typing.Container|0",
+    "3.13|library/typing|typing.Generic|0"
+   ]
+  }
+ },
+ {
+  "id": "q09",
+  "version": "3.9",
+  "type": "version-diff",
+  "question": "Can datetime parse an ISO 8601 string that ends in Z?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 2,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|strftime-and-strptime-format-codes|4",
+    "3.9|library/datetime|datetime.date.isoformat|0"
+   ],
+   "embeddings": [
+    "3.9|library/datetime|datetime.datetime.isoformat|0",
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|datetime.date.isoformat|0"
+   ],
+   "hybrid": [
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|datetime.date.isoformat|0",
+    "3.9|library/datetime|datetime.datetime.isoformat|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|datetime.time.fromisoformat|0",
+    "3.9|library/datetime|datetime.datetime.isoformat|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|datetime.date.isoformat|0",
+    "3.9|library/datetime|datetime.time.fromisoformat|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.9|library/datetime|datetime.date.isoformat|0",
+    "3.9|library/datetime|datetime.datetime.isoformat|0"
+   ]
+  }
+ },
+ {
+  "id": "q10",
+  "version": "3.13",
+  "type": "version-diff",
+  "question": "Can datetime parse an ISO 8601 string that ends in Z?",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 4,
+   "hybrid": 3,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/datetime|strftime-and-strptime-format-codes|5",
+    "3.13|whatsnew/3.11|datetime|0",
+    "3.13|library/sqlite3|adapter-and-converter-recipes|1"
+   ],
+   "embeddings": [
+    "3.13|library/datetime|datetime.date.isoformat|0",
+    "3.13|library/datetime|datetime.datetime.isoformat|0",
+    "3.13|library/datetime|technical-detail|4"
+   ],
+   "hybrid": [
+    "3.13|library/datetime|datetime.date.isoformat|0",
+    "3.13|library/datetime|strftime-and-strptime-format-codes|5",
+    "3.13|library/datetime|datetime.datetime.fromisoformat|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/datetime|strftime-and-strptime-format-codes|5",
+    "3.13|library/datetime|datetime.datetime.fromisoformat|0",
+    "3.13|library/datetime|datetime.datetime.isoformat|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/datetime|strftime-and-strptime-format-codes|5",
+    "3.13|library/datetime|datetime.date.isoformat|0",
+    "3.13|library/datetime|datetime.datetime.fromisoformat|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/datetime|strftime-and-strptime-format-codes|5",
+    "3.13|library/datetime|datetime.date.isoformat|0",
+    "3.13|library/datetime|datetime.datetime.fromisoformat|0"
+   ]
+  }
+ },
+ {
+  "id": "q11",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I run several coroutines at the same time and get all their return values?",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 2,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/asyncio-task|asyncio.all_tasks|0",
+    "3.9|library/zoneinfo|compile-time-configuration|0",
+    "3.9|library/asyncio-task|asyncio.gather|0"
+   ],
+   "embeddings": [
+    "3.9|library/asyncio-task|asyncio.gather|1",
+    "3.9|library/asyncio-task|asyncio.run_coroutine_threadsafe|0",
+    "3.9|library/asyncio-dev|concurrency-and-multithreading|1"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-task|asyncio.all_tasks|0",
+    "3.9|library/asyncio-task|asyncio.gather|0",
+    "3.9|library/asyncio-task|asyncio.as_completed|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/asyncio-task|asyncio.gather|0",
+    "3.9|library/asyncio-task|asyncio.as_completed|0",
+    "3.9|library/asyncio-task|asyncio.Task.get_stack|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/asyncio-task|asyncio.gather|0",
+    "3.9|library/asyncio-task|asyncio.as_completed|0",
+    "3.9|library/asyncio-task|asyncio.run|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/asyncio-task|asyncio.gather|0",
+    "3.9|library/asyncio-task|asyncio.as_completed|0",
+    "3.9|library/asyncio-task|asyncio.run|0"
+   ]
+  }
+ },
+ {
+  "id": "q12",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How can I call a slow blocking function from async code without freezing everything?",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/asyncio-dev|concurrency-and-multithreading|1",
+    "3.9|faq/windows|how-do-i-check-for-a-keypress-without-blocking|0",
+    "3.9|library/asyncio-dev|running-blocking-code|0"
+   ],
+   "embeddings": [
+    "3.9|library/asyncio-dev|running-blocking-code|0",
+    "3.9|library/asyncio-task|asyncio.to_thread|1",
+    "3.9|library/asyncio-task|asyncio.to_thread|2"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-dev|running-blocking-code|0",
+    "3.9|library/asyncio-task|asyncio.to_thread|1",
+    "3.9|library/asyncio-dev|concurrency-and-multithreading|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/asyncio-dev|running-blocking-code|0",
+    "3.9|library/asyncio-task|asyncio.to_thread|2",
+    "3.9|library/asyncio-task|asyncio.sleep|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/asyncio-task|asyncio.to_thread|2",
+    "3.9|library/asyncio-dev|running-blocking-code|0",
+    "3.9|library/asyncio-task|asyncio.sleep|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/asyncio-task|asyncio.to_thread|2",
+    "3.9|library/asyncio-dev|running-blocking-code|0",
+    "3.9|library/asyncio-task|asyncio.sleep|0"
+   ]
+  }
+ },
+ {
+  "id": "q13",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "Copy a folder with everything in it even if the destination already exists",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 2,
+   "hybrid": 2,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|copytree-example|0",
+    "3.9|library/shutil|shutil.copytree|2"
+   ],
+   "embeddings": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|shutil.copytree|2",
+    "3.9|library/shutil|shutil.copy|0"
+   ],
+   "hybrid": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|shutil.copytree|2",
+    "3.9|library/shutil|shutil.copy|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|copytree-example|0",
+    "3.9|library/shutil|shutil.copytree|2"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|copytree-example|0",
+    "3.9|library/shutil|shutil.copytree|2"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/shutil|shutil.move|0",
+    "3.9|library/shutil|copytree-example|0",
+    "3.9|library/shutil|shutil.copytree|2"
+   ]
+  }
+ },
+ {
+  "id": "q14",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I run a command and get what it printed as a string?",
+  "rank": {
+   "BM25": 14,
+   "embeddings": 1,
+   "hybrid": 3,
+   "hybrid + original reranker": 10,
+   "hybrid + original reranker, version in text": 10,
+   "hybrid + fine-tuned reranker": 9
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/json|cmdoption-json-tool-arg-infile|0",
+    "3.9|library/subprocess|subprocess.Popen|3",
+    "3.9|library/exceptions|MemoryError|0"
+   ],
+   "embeddings": [
+    "3.9|library/subprocess|subprocess.getoutput|0",
+    "3.9|library/subprocess|subprocess.getstatusoutput|0",
+    "3.9|library/subprocess|subprocess.Popen|3"
+   ],
+   "hybrid": [
+    "3.9|library/subprocess|subprocess.Popen|3",
+    "3.9|library/subprocess|subprocess.call|0",
+    "3.9|library/subprocess|subprocess.check_output|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/subprocess|subprocess.Popen|3",
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|2",
+    "3.9|library/subprocess|subprocess.Popen|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|2",
+    "3.9|library/subprocess|subprocess.Popen|3",
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|2",
+    "3.9|faq/windows|how-do-i-run-a-python-program-under-windows|1",
+    "3.9|library/subprocess|subprocess.Popen|3"
+   ]
+  }
+ },
+ {
+  "id": "q15",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I make instances of a dataclass read-only?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 3,
+   "hybrid": 3,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 5
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/dataclasses|dataclasses.dataclass|4",
+    "3.9|library/dataclasses|dataclasses.make_dataclass|0",
+    "3.9|library/dataclasses|dataclasses.make_dataclass|1"
+   ],
+   "embeddings": [
+    "3.9|library/dataclasses|dataclasses.make_dataclass|1",
+    "3.9|library/dataclasses|dataclasses.make_dataclass|0",
+    "3.9|library/dataclasses|frozen-instances|0"
+   ],
+   "hybrid": [
+    "3.9|library/dataclasses|dataclasses.make_dataclass|1",
+    "3.9|library/dataclasses|dataclasses.make_dataclass|0",
+    "3.9|library/dataclasses|dataclasses.dataclass|4"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|2",
+    "3.9|library/dataclasses|dataclasses.dataclass|4"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|2",
+    "3.9|library/dataclasses|dataclasses.dataclass|4"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|2",
+    "3.9|library/dataclasses|dataclasses.make_dataclass|0"
+   ]
+  }
+ },
+ {
+  "id": "q16",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How can my program find out which version of a pip package is installed?",
+  "rank": {
+   "BM25": 8,
+   "embeddings": 1,
+   "hybrid": 4,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|installing/index|work-with-multiple-versions-of-python-installed-in-parallel|0"
+   ],
+   "embeddings": [
+    "3.9|library/importlib.metadata|overview|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|tutorial/venv|managing-packages-with-pip|0"
+   ],
+   "hybrid": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|installing/index|basic-usage|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|library/importlib.metadata|overview|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|library/importlib.metadata|overview|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|library/importlib.metadata|overview|0"
+   ]
+  }
+ },
+ {
+  "id": "q17",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I read query results by column name instead of position in sqlite?",
+  "rank": {
+   "BM25": null,
+   "embeddings": 1,
+   "hybrid": 8,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0",
+    "3.9|library/sqlite3|sqlite3.PARSE_COLNAMES|0",
+    "3.9|library/sqlite3|sqlite3.Row.keys|0"
+   ],
+   "embeddings": [
+    "3.9|library/sqlite3|sqlite3.Connection.row_factory|0",
+    "3.9|library/sqlite3|sqlite3.PARSE_COLNAMES|0",
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0"
+   ],
+   "hybrid": [
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0",
+    "3.9|library/sqlite3|sqlite3.PARSE_COLNAMES|0",
+    "3.9|library/sqlite3|module-sqlite3|3"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/sqlite3|accessing-columns-by-name-instead-of-by-index|0",
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0",
+    "3.9|library/sqlite3|module-sqlite3|3"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/sqlite3|accessing-columns-by-name-instead-of-by-index|0",
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0",
+    "3.9|library/sqlite3|module-sqlite3|3"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/sqlite3|accessing-columns-by-name-instead-of-by-index|0",
+    "3.9|library/sqlite3|sqlite3.Cursor.description|0",
+    "3.9|library/sqlite3|module-sqlite3|3"
+   ]
+  }
+ },
+ {
+  "id": "q18",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I pass user input into an SQL query safely?",
+  "rank": {
+   "BM25": 6,
+   "embeddings": 3,
+   "hybrid": 2,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/cgi|introduction|0",
+    "3.9|library/sqlite3|sqlite3.connect|2",
+    "3.9|library/cgi|higher-level-interface|1"
+   ],
+   "embeddings": [
+    "3.9|library/cgi|higher-level-interface|1",
+    "3.9|library/sqlite3|module-sqlite3|2",
+    "3.9|library/sqlite3|module-sqlite3|3"
+   ],
+   "hybrid": [
+    "3.9|library/cgi|higher-level-interface|1",
+    "3.9|library/sqlite3|module-sqlite3|3",
+    "3.9|library/sqlite3|sqlite3.complete_statement|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/sqlite3|sqlite3.connect|2",
+    "3.9|library/sqlite3|module-sqlite3|3",
+    "3.9|tutorial/errors|handling-exceptions|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/sqlite3|sqlite3.connect|2",
+    "3.9|library/sqlite3|module-sqlite3|3",
+    "3.9|library/cgi|introduction|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/sqlite3|sqlite3.connect|2",
+    "3.9|library/sqlite3|module-sqlite3|3",
+    "3.9|library/cgi|introduction|0"
+   ]
+  }
+ },
+ {
+  "id": "q19",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I convert an aware datetime to another time zone like Los Angeles?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/datetime|datetime.datetime.astimezone|1",
+    "3.9|whatsnew/3.9|zoneinfo|0"
+   ],
+   "embeddings": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/datetime|tzinfo-objects|7",
+    "3.9|library/zoneinfo|using-zoneinfo|0"
+   ],
+   "hybrid": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/datetime|datetime.datetime.astimezone|1",
+    "3.9|library/zoneinfo|using-zoneinfo|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/zoneinfo|using-zoneinfo|0",
+    "3.9|library/datetime|datetime.datetime.astimezone|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/zoneinfo|using-zoneinfo|0",
+    "3.9|library/datetime|datetime.datetime.astimezone|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/zoneinfo|using-zoneinfo|1",
+    "3.9|library/zoneinfo|using-zoneinfo|0",
+    "3.9|library/datetime|datetime.datetime.astimezone|1"
+   ]
+  }
+ },
+ {
+  "id": "q20",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "Pack a whole directory into a zip file",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 4,
+   "hybrid": 2,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 3,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|library/shutil|shutil.make_archive|0",
+    "3.9|library/shutil|shutil.register_unpack_format|0"
+   ],
+   "embeddings": [
+    "3.9|library/shutil|shutil.unpack_archive|0",
+    "3.9|library/importlib.metadata|distribution-files|0",
+    "3.9|library/shutil|archiving-example|0"
+   ],
+   "hybrid": [
+    "3.9|library/shutil|shutil.unpack_archive|0",
+    "3.9|library/shutil|shutil.make_archive|0",
+    "3.9|library/shutil|shutil.register_unpack_format|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/shutil|shutil.register_unpack_format|0",
+    "3.9|library/shutil|shutil.unpack_archive|0",
+    "3.9|library/shutil|shutil.make_archive|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/shutil|shutil.register_unpack_format|0",
+    "3.9|library/shutil|shutil.unpack_archive|0",
+    "3.9|library/shutil|shutil.make_archive|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/shutil|shutil.register_unpack_format|0",
+    "3.9|library/shutil|shutil.unpack_archive|0",
+    "3.9|library/shutil|shutil.make_archive|0"
+   ]
+  }
+ },
+ {
+  "id": "q21",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "Merge two dictionaries with an operator",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|what-s-up-with-the-comma-operator-s-precedence|0",
+    "3.9|faq/programming|why-did-changing-list-y-also-change-list-x|3"
+   ],
+   "embeddings": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|why-are-default-values-shared-between-objects|0",
+    "3.9|faq/programming|why-did-changing-list-y-also-change-list-x|2"
+   ],
+   "hybrid": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|why-are-default-values-shared-between-objects|0",
+    "3.9|faq/programming|how-can-i-sort-one-list-by-values-from-another-list|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|when-can-i-rely-on-identity-tests-with-the-is-operator|2",
+    "3.9|faq/programming|what-s-up-with-the-comma-operator-s-precedence|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|what-s-up-with-the-comma-operator-s-precedence|0",
+    "3.9|faq/programming|when-can-i-rely-on-identity-tests-with-the-is-operator|2"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|whatsnew/3.9|dictionary-merge-update-operators|0",
+    "3.9|faq/programming|what-s-up-with-the-comma-operator-s-precedence|0",
+    "3.9|faq/programming|when-can-i-rely-on-identity-tests-with-the-is-operator|2"
+   ]
+  }
+ },
+ {
+  "id": "q22",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How do I remove a known prefix from a string without slicing?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|library/venv|creating-virtual-environments|6",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0"
+   ],
+   "embeddings": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ],
+   "hybrid": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|whatsnew/3.9|new-string-methods-to-remove-prefixes-and-suffixes|0",
+    "3.9|faq/programming|is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ]
+  }
+ },
+ {
+  "id": "q23",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "I changed a module's source code. How do I load it again in the running interpreter?",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/cgi|debugging-cgi-scripts|2",
+    "3.9|library/imp|imp.acquire_lock|0",
+    "3.9|library/imp|imp.reload|0"
+   ],
+   "embeddings": [
+    "3.9|faq/programming|when-i-edit-an-imported-module-and-reimport-it-the-changes-don-t-show-up-why-does-this-happen|0",
+    "3.9|library/imp|imp.reload|0",
+    "3.9|faq/programming|when-i-edit-an-imported-module-and-reimport-it-the-changes-don-t-show-up-why-does-this-happen|1"
+   ],
+   "hybrid": [
+    "3.9|library/imp|imp.reload|0",
+    "3.9|faq/library|where-is-the-math-py-socket-py-regex-py-etc-source-file|0",
+    "3.9|library/cgi|debugging-cgi-scripts|2"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/imp|imp.reload|0",
+    "3.9|library/imp|imp.load_module|0",
+    "3.9|library/imp|imp.acquire_lock|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/imp|imp.reload|0",
+    "3.9|library/imp|imp.load_module|0",
+    "3.9|faq/programming|when-i-edit-an-imported-module-and-reimport-it-the-changes-don-t-show-up-why-does-this-happen|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/imp|imp.reload|0",
+    "3.9|library/imp|imp.load_module|0",
+    "3.9|faq/programming|when-i-edit-an-imported-module-and-reimport-it-the-changes-don-t-show-up-why-does-this-happen|0"
+   ]
+  }
+ },
+ {
+  "id": "q24",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "Write a minimal setup.py for a single module",
+  "rank": {
+   "BM25": null,
+   "embeddings": 2,
+   "hybrid": 4,
+   "hybrid + original reranker": 4,
+   "hybrid + original reranker, version in text": 4,
+   "hybrid + fine-tuned reranker": 4
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/pathlib|concrete-paths|1",
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|distutils/introduction|distutils-specific-terminology|0"
+   ],
+   "embeddings": [
+    "3.9|distutils/introduction|concepts-terminology|0",
+    "3.9|distutils/introduction|a-simple-example|0",
+    "3.9|distutils/introduction|a-simple-example|1"
+   ],
+   "hybrid": [
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|distutils/introduction|concepts-terminology|0",
+    "3.9|distutils/introduction|distutils-specific-terminology|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|distutils/introduction|concepts-terminology|0",
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|faq/programming|how-do-i-share-global-variables-across-modules|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|distutils/introduction|concepts-terminology|0",
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|faq/programming|how-do-i-share-global-variables-across-modules|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|distutils/introduction|concepts-terminology|0",
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|faq/programming|how-do-i-share-global-variables-across-modules|0"
+   ]
+  }
+ },
+ {
+  "id": "q25",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "How does a CGI script read the fields a visitor submitted in a form?",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 3,
+   "hybrid": 3,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/cgi|introduction|0",
+    "3.9|library/cgi|using-the-cgi-module|3",
+    "3.9|library/cgi|using-the-cgi-module|1"
+   ],
+   "embeddings": [
+    "3.9|library/cgi|introduction|0",
+    "3.9|library/cgi|higher-level-interface|0",
+    "3.9|library/cgi|using-the-cgi-module|1"
+   ],
+   "hybrid": [
+    "3.9|library/cgi|introduction|0",
+    "3.9|library/cgi|using-the-cgi-module|3",
+    "3.9|library/cgi|using-the-cgi-module|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/cgi|using-the-cgi-module|1",
+    "3.9|library/cgi|using-the-cgi-module|3",
+    "3.9|library/cgi|introduction|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/cgi|using-the-cgi-module|1",
+    "3.9|library/cgi|using-the-cgi-module|3",
+    "3.9|library/cgi|using-the-cgi-module|5"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/cgi|using-the-cgi-module|1",
+    "3.9|library/cgi|using-the-cgi-module|3",
+    "3.9|library/cgi|using-the-cgi-module|5"
+   ]
+  }
+ },
+ {
+  "id": "q26",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "RuntimeWarning: coroutine 'main' was never awaited",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/exceptions|exception-hierarchy|2",
+    "3.9|library/asyncio-task|awaitables|0"
+   ],
+   "embeddings": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/asyncio-task|coroutines|0",
+    "3.9|library/asyncio-sync|asyncio.Condition.wait|0"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/asyncio-task|coroutines|0",
+    "3.9|library/asyncio-task|awaitables|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/asyncio-task|awaitables|0",
+    "3.9|library/asyncio-task|awaitables|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/asyncio-task|awaitables|0",
+    "3.9|library/asyncio-task|awaitables|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/asyncio-dev|detect-never-awaited-coroutines|0",
+    "3.9|library/asyncio-task|awaitables|1",
+    "3.9|library/asyncio-task|awaitables|0"
+   ]
+  }
+ },
+ {
+  "id": "q27",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "UnboundLocalError: local variable 'counter' referenced before assignment, but it is defined at the top of the file",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ],
+   "embeddings": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ],
+   "hybrid": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|0",
+    "3.9|library/exceptions|UnboundLocalError|0",
+    "3.9|faq/programming|why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value|1"
+   ]
+  }
+ },
+ {
+  "id": "q28",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "My function's list argument keeps the items from earlier calls",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 10,
+   "hybrid": 2,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 5,
+   "hybrid + fine-tuned reranker": 6
+  },
+  "top3": {
+   "BM25": [
+    "3.9|faq/programming|how-do-i-convert-between-tuples-and-lists|0",
+    "3.9|library/shutil|shutil.copytree|1",
+    "3.9|faq/programming|why-are-default-values-shared-between-objects|0"
+   ],
+   "embeddings": [
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0",
+    "3.9|faq/programming|how-do-i-write-a-function-with-output-parameters-call-by-reference|1",
+    "3.9|faq/programming|why-does-a-tuple-i-item-raise-an-exception-when-the-addition-works|1"
+   ],
+   "hybrid": [
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0",
+    "3.9|faq/programming|why-are-default-values-shared-between-objects|0",
+    "3.9|faq/programming|how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|faq/programming|what-does-the-slash-in-the-parameter-list-of-a-function-mean|0",
+    "3.9|library/shutil|shutil.copytree|1",
+    "3.9|faq/programming|why-are-default-values-shared-between-objects|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/shutil|shutil.copytree|1",
+    "3.9|faq/programming|how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another|0",
+    "3.9|faq/programming|how-do-you-remove-multiple-items-from-a-list|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/shutil|shutil.copytree|1",
+    "3.9|faq/programming|how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another|0",
+    "3.9|faq/programming|what-does-the-slash-in-the-parameter-list-of-a-function-mean|0"
+   ]
+  }
+ },
+ {
+  "id": "q29",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "Child process never finishes when I read its output through a pipe and call wait()",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/subprocess|subprocess.check_call|0"
+   ],
+   "embeddings": [
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.communicate|0"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/subprocess|subprocess.check_call|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.check_call|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.Popen.communicate|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/subprocess|subprocess.Popen.wait|0",
+    "3.9|library/asyncio-subprocess|asyncio.subprocess.Process.wait|0",
+    "3.9|library/subprocess|subprocess.Popen.communicate|0"
+   ]
+  }
+ },
+ {
+  "id": "q30",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "ValueError: mutable default <class 'list'> for field items is not allowed: use default_factory",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/dataclasses|default-factory-functions|0",
+    "3.9|library/dataclasses|dataclasses.field|0",
+    "3.9|library/dataclasses|mutable-default-values|1"
+   ],
+   "embeddings": [
+    "3.9|library/dataclasses|default-factory-functions|0",
+    "3.9|library/dataclasses|dataclasses.field|1",
+    "3.9|library/dataclasses|mutable-default-values|1"
+   ],
+   "hybrid": [
+    "3.9|library/dataclasses|default-factory-functions|0",
+    "3.9|library/dataclasses|dataclasses.field|0",
+    "3.9|library/dataclasses|dataclasses.field|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|1",
+    "3.9|library/dataclasses|default-factory-functions|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|1",
+    "3.9|library/dataclasses|default-factory-functions|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/dataclasses|mutable-default-values|1",
+    "3.9|library/dataclasses|dataclasses.field|1",
+    "3.9|library/dataclasses|default-factory-functions|0"
+   ]
+  }
+ },
+ {
+  "id": "q31",
+  "version": "3.9",
+  "type": "reference",
+  "question": "What does json.dumps do with NaN and infinity by default?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.dumps|0"
+   ],
+   "embeddings": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.JSONEncoder|1"
+   ],
+   "hybrid": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.JSONEncoder|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.JSONEncoder|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.JSONEncoder|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/json|infinite-and-nan-number-values|0",
+    "3.9|library/json|json.dump|1",
+    "3.9|library/json|json.JSONEncoder|1"
+   ]
+  }
+ },
+ {
+  "id": "q32",
+  "version": "3.9",
+  "type": "reference",
+  "question": "Which directories are searched for IANA time zone files?",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 8,
+   "hybrid": 4,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|configuring-the-data-sources|0",
+    "3.9|library/zoneinfo|data-sources|0"
+   ],
+   "embeddings": [
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|environment-configuration|0",
+    "3.9|library/zoneinfo|environment-configuration|1"
+   ],
+   "hybrid": [
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|data-sources|0",
+    "3.9|library/zoneinfo|module-zoneinfo|0"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/zoneinfo|configuring-the-data-sources|0",
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|zoneinfo.TZPATH|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/zoneinfo|configuring-the-data-sources|0",
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|zoneinfo.TZPATH|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/zoneinfo|configuring-the-data-sources|0",
+    "3.9|library/zoneinfo|zoneinfo.available_timezones|0",
+    "3.9|library/zoneinfo|zoneinfo.TZPATH|0"
+   ]
+  }
+ },
+ {
+  "id": "q33",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Read settings from a TOML file",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 2,
+   "hybrid": 2,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|examples|0"
+   ],
+   "embeddings": [
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|examples|0",
+    "3.13|library/tomllib|module-tomllib|1"
+   ],
+   "hybrid": [
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|examples|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|examples|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|examples|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|module-tomllib|0",
+    "3.13|library/tomllib|examples|0"
+   ]
+  }
+ },
+ {
+  "id": "q34",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Start several tasks and cancel the rest as soon as one of them fails",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/asyncio-dev|concurrency-and-multithreading|0",
+    "3.13|library/asyncio-task|asyncio.Task|0",
+    "3.13|library/asyncio-task|task-groups|2"
+   ],
+   "embeddings": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1",
+    "3.13|library/asyncio-task|task-groups|3"
+   ],
+   "hybrid": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1",
+    "3.13|library/asyncio-queue|examples|2"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|task-groups|3",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|task-groups|3",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|task-groups|3",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|0"
+   ]
+  }
+ },
+ {
+  "id": "q35",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "How do I force callers to pass dataclass fields by keyword?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 11,
+   "hybrid": 2,
+   "hybrid + original reranker": 5,
+   "hybrid + original reranker, version in text": 9,
+   "hybrid + fine-tuned reranker": 8
+  },
+  "top3": {
+   "BM25": [
+    "3.13|whatsnew/3.10|keyword-only-fields|0",
+    "3.13|library/dataclasses|re-ordering-of-keyword-only-parameters-in-init|0",
+    "3.13|library/dataclasses|dataclasses.KW_ONLY|0"
+   ],
+   "embeddings": [
+    "3.13|library/dataclasses|re-ordering-of-keyword-only-parameters-in-init|0",
+    "3.13|library/dataclasses|dataclasses.dataclass|1",
+    "3.13|library/typing|typing.dataclass_transform|3"
+   ],
+   "hybrid": [
+    "3.13|library/dataclasses|re-ordering-of-keyword-only-parameters-in-init|0",
+    "3.13|whatsnew/3.10|keyword-only-fields|0",
+    "3.13|library/dataclasses|dataclasses.make_dataclass|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/dataclasses|dataclasses.replace|0",
+    "3.13|library/typing|typing.dataclass_transform|2",
+    "3.13|library/dataclasses|dataclasses.dataclass|6"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/dataclasses|dataclasses.replace|0",
+    "3.13|library/typing|typing.dataclass_transform|2",
+    "3.13|library/dataclasses|dataclasses.dataclass|6"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/dataclasses|dataclasses.replace|0",
+    "3.13|library/typing|typing.dataclass_transform|2",
+    "3.13|library/dataclasses|dataclasses.dataclass|6"
+   ]
+  }
+ },
+ {
+  "id": "q36",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Attach extra information to an exception before re-raising it",
+  "rank": {
+   "BM25": 12,
+   "embeddings": 1,
+   "hybrid": 2,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/logging|logging.Logger.propagate|1",
+    "3.13|whatsnew/3.11|cheaper-lazy-python-frames|0",
+    "3.13|tutorial/errors|raising-exceptions|0"
+   ],
+   "embeddings": [
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|0",
+    "3.13|library/exceptions|BaseException.__context__|0",
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|3"
+   ],
+   "hybrid": [
+    "3.13|tutorial/errors|raising-exceptions|0",
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|0",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|0",
+    "3.13|tutorial/errors|raising-exceptions|0",
+    "3.13|library/exceptions|BaseException.__context__|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|0",
+    "3.13|tutorial/errors|raising-exceptions|0",
+    "3.13|library/exceptions|BaseException.with_traceback|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|tutorial/errors|enriching-exceptions-with-notes|0",
+    "3.13|tutorial/errors|raising-exceptions|0",
+    "3.13|library/exceptions|KeyboardInterrupt|0"
+   ]
+  }
+ },
+ {
+  "id": "q37",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Catch errors of different types that were raised together as a group",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/logging|logging.basicConfig|2",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|3",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|0"
+   ],
+   "embeddings": [
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|2",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|4",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|3"
+   ],
+   "hybrid": [
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|3",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|4",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|4",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|2",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|4",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|2",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|4",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|2",
+    "3.13|tutorial/errors|raising-and-handling-multiple-unrelated-exceptions|3"
+   ]
+  }
+ },
+ {
+  "id": "q38",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Recursively visit all files in a directory with pathlib, like os.walk",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 4,
+   "hybrid + fine-tuned reranker": 4
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/pathlib|pathlib.Path.walk|3",
+    "3.13|whatsnew/3.12|pathlib|0",
+    "3.13|library/pathlib|pathlib.Path.walk|4"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|pathlib|0",
+    "3.13|library/pathlib|pathlib.Path.walk|2",
+    "3.13|library/pathlib|basic-use|0"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.12|pathlib|0",
+    "3.13|library/pathlib|pathlib.Path.walk|3",
+    "3.13|library/pathlib|pathlib.Path.walk|2"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/pathlib|pathlib.Path.walk|3",
+    "3.13|library/pathlib|pathlib.Path.walk|2",
+    "3.13|whatsnew/3.12|pathlib|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/pathlib|pathlib.Path.walk|3",
+    "3.13|library/pathlib|pathlib.Path.walk|2",
+    "3.13|library/pathlib|pathlib.Path.walk|4"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/pathlib|pathlib.Path.walk|3",
+    "3.13|library/pathlib|pathlib.Path.walk|2",
+    "3.13|library/pathlib|pathlib.Path.walk|4"
+   ]
+  }
+ },
+ {
+  "id": "q39",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Mark a method as replacing one from the parent class so the type checker verifies it",
+  "rank": {
+   "BM25": 9,
+   "embeddings": 2,
+   "hybrid": 5,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/typing|typing.TypeIs|2",
+    "3.13|library/typing|typing.SupportsAbs|0",
+    "3.13|library/typing|typing.final|0"
+   ],
+   "embeddings": [
+    "3.13|library/typing|typing.runtime_checkable|0",
+    "3.13|library/typing|typing.override|0",
+    "3.13|library/typing|typing.final|0"
+   ],
+   "hybrid": [
+    "3.13|library/typing|typing.final|0",
+    "3.13|library/typing|typing.TypeIs|2",
+    "3.13|library/typing|typing.runtime_checkable|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/typing|typing.runtime_checkable|0",
+    "3.13|library/typing|typing.final|0",
+    "3.13|whatsnew/3.12|pep-698-override-decorator-for-static-typing|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.12|pep-698-override-decorator-for-static-typing|0",
+    "3.13|library/dataclasses|dataclasses.replace|0",
+    "3.13|library/typing|typing.runtime_checkable|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/dataclasses|dataclasses.replace|0",
+    "3.13|whatsnew/3.12|pep-698-override-decorator-for-static-typing|0",
+    "3.13|library/typing|typing.runtime_checkable|0"
+   ]
+  }
+ },
+ {
+  "id": "q40",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Annotate a method that returns an instance of its own class",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 2,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|faq/programming|how-can-i-find-the-methods-or-attributes-of-an-object|0"
+   ],
+   "embeddings": [
+    "3.13|library/typing|typing.Self|1",
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|0"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|faq/programming|how-can-i-find-the-methods-or-attributes-of-an-object|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|faq/programming|how-can-i-find-the-methods-or-attributes-of-an-object|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|faq/programming|how-can-i-find-the-methods-or-attributes-of-an-object|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|whatsnew/3.11|pep-673-self-type|0",
+    "3.13|library/typing|typing.Self|1",
+    "3.13|faq/programming|how-can-i-find-the-methods-or-attributes-of-an-object|0"
+   ]
+  }
+ },
+ {
+  "id": "q41",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "How do I make some keys of a TypedDict optional?",
+  "rank": {
+   "BM25": 5,
+   "embeddings": 3,
+   "hybrid": 3,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1",
+    "3.13|library/typing|typing.TypedDict.__total__|0"
+   ],
+   "embeddings": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict|1"
+   ],
+   "hybrid": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1",
+    "3.13|library/typing|typing.TypedDict|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict|2",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict|2",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|0",
+    "3.13|library/typing|typing.TypedDict|2",
+    "3.13|library/typing|typing.TypedDict.__optional_keys__|1"
+   ]
+  }
+ },
+ {
+  "id": "q42",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Tell the consumers of an asyncio queue that no more items will come",
+  "rank": {
+   "BM25": 11,
+   "embeddings": 8,
+   "hybrid": 10,
+   "hybrid + original reranker": 9,
+   "hybrid + original reranker, version in text": 8,
+   "hybrid + fine-tuned reranker": 9
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/asyncio-queue|asyncio.Queue.task_done|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.maxsize|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.put|0"
+   ],
+   "embeddings": [
+    "3.13|library/asyncio-queue|asyncio.Queue.get|0",
+    "3.13|library/asyncio-queue|asyncio.Queue|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.join|0"
+   ],
+   "hybrid": [
+    "3.13|library/asyncio-queue|asyncio.Queue.get|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.join|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.put|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/asyncio-queue|asyncio.Queue.task_done|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.join|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.put|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/asyncio-queue|asyncio.Queue.task_done|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.join|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.put|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/asyncio-queue|asyncio.Queue.task_done|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.join|0",
+    "3.13|library/asyncio-queue|asyncio.Queue.maxsize|0"
+   ]
+  }
+ },
+ {
+  "id": "q43",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Let the user press Ctrl+C to stop an asyncio program cleanly",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-subprocess|asyncio.subprocess.Process.send_signal|0",
+    "3.13|library/subprocess|subprocess.Popen.send_signal|0"
+   ],
+   "embeddings": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1",
+    "3.13|library/asyncio-task|task-cancellation|0"
+   ],
+   "hybrid": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-task|task-cancellation|0",
+    "3.13|library/asyncio-runner|asyncio.run|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-task|task-cancellation|0",
+    "3.13|library/asyncio-subprocess|asyncio.subprocess.Process.send_signal|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-task|task-cancellation|0",
+    "3.13|library/asyncio-task|asyncio.Task.uncancel|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/asyncio-runner|handling-keyboard-interruption|0",
+    "3.13|library/asyncio-task|task-cancellation|0",
+    "3.13|library/asyncio-task|asyncio.Task.uncancel|1"
+   ]
+  }
+ },
+ {
+  "id": "q44",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "How do I insert many rows into sqlite with one call?",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 3,
+   "hybrid": 1,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/sqlite3|sqlite3.Cursor.fetchmany|0",
+    "3.13|library/sqlite3|tutorial|2",
+    "3.13|library/sqlite3|sqlite3.Cursor.rowcount|0"
+   ],
+   "embeddings": [
+    "3.13|library/sqlite3|how-to-use-connection-shortcut-methods|1",
+    "3.13|library/sqlite3|how-to-convert-sqlite-values-to-custom-python-types|2",
+    "3.13|library/sqlite3|tutorial|2"
+   ],
+   "hybrid": [
+    "3.13|library/sqlite3|tutorial|2",
+    "3.13|library/sqlite3|how-to-use-connection-shortcut-methods|1",
+    "3.13|library/sqlite3|sqlite3.Cursor.executemany|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/sqlite3|sqlite3.Cursor.fetchmany|0",
+    "3.13|library/sqlite3|tutorial|2",
+    "3.13|library/sqlite3|sqlite3.Cursor.fetchall|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/sqlite3|sqlite3.Cursor.fetchmany|0",
+    "3.13|library/sqlite3|tutorial|2",
+    "3.13|library/sqlite3|tutorial|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/sqlite3|sqlite3.Cursor.fetchmany|0",
+    "3.13|library/sqlite3|tutorial|2",
+    "3.13|library/sqlite3|tutorial|1"
+   ]
+  }
+ },
+ {
+  "id": "q45",
+  "version": "3.13",
+  "type": "how-to",
+  "question": "Try out Python without the global interpreter lock",
+  "rank": {
+   "BM25": 16,
+   "embeddings": 5,
+   "hybrid": 6,
+   "hybrid + original reranker": 4,
+   "hybrid + original reranker, version in text": 4,
+   "hybrid + fine-tuned reranker": 4
+  },
+  "top3": {
+   "BM25": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|library/asyncio-sync|asyncio.Lock|0"
+   ],
+   "embeddings": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|faq/library|what-kinds-of-global-value-mutation-are-thread-safe|0"
+   ],
+   "hybrid": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|faq/library|what-kinds-of-global-value-mutation-are-thread-safe|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|0",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|2",
+    "3.13|faq/library|can-t-we-get-rid-of-the-global-interpreter-lock|1"
+   ]
+  }
+ },
+ {
+  "id": "q46",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "ModuleNotFoundError: No module named 'distutils'",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|library/exceptions|exception-hierarchy|1",
+    "3.13|whatsnew/3.12|distutils|0"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|distutils|0",
+    "3.13|installing/index|key-terms|1",
+    "3.13|whatsnew/3.10|distutils|0"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.12|distutils|0",
+    "3.13|whatsnew/3.10|distutils|0",
+    "3.13|whatsnew/3.12|ensurepip|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|installing/index|key-terms|1",
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.12|distutils|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.10|distutils|0",
+    "3.13|whatsnew/3.12|distutils|0",
+    "3.13|installing/index|key-terms|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|installing/index|key-terms|1",
+    "3.13|whatsnew/3.10|distutils|0",
+    "3.13|whatsnew/3.12|distutils|0"
+   ]
+  }
+ },
+ {
+  "id": "q47",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "ModuleNotFoundError: No module named 'imp'",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 4,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.12|imp|1",
+    "3.13|whatsnew/3.12|imp|0"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|imp|0",
+    "3.13|whatsnew/3.12|imp|1",
+    "3.13|whatsnew/3.10|deprecated|4"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.12|imp|0",
+    "3.13|whatsnew/3.12|imp|1",
+    "3.13|whatsnew/3.10|deprecated|4"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.10|attributeerrors|0",
+    "3.13|whatsnew/3.12|imp|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.12|imp|1",
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.10|attributeerrors|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.12|imp|0",
+    "3.13|whatsnew/3.10|attributeerrors|0"
+   ]
+  }
+ },
+ {
+  "id": "q48",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "ModuleNotFoundError: No module named 'cgi'",
+  "rank": {
+   "BM25": 8,
+   "embeddings": 10,
+   "hybrid": 2,
+   "hybrid + original reranker": 3,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 3
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|library/exceptions|exception-hierarchy|1",
+    "3.13|tutorial/errors|handling-exceptions|1"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|pending-removal-in-python-3-15|0",
+    "3.13|whatsnew/3.13|new-deprecations|2",
+    "3.13|whatsnew/3.13|pending-removal-in-python-3-15|0"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.13|new-deprecations|1",
+    "3.13|whatsnew/3.13|pep-594-remove-dead-batteries-from-the-standard-library|0",
+    "3.13|whatsnew/3.12|pending-removal-in-python-3-15|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|whatsnew/3.10|attributeerrors|0",
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.13|pep-594-remove-dead-batteries-from-the-standard-library|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.10|attributeerrors|0",
+    "3.13|whatsnew/3.13|pep-594-remove-dead-batteries-from-the-standard-library|0",
+    "3.13|library/exceptions|ModuleNotFoundError|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|whatsnew/3.10|attributeerrors|0",
+    "3.13|library/exceptions|ModuleNotFoundError|0",
+    "3.13|whatsnew/3.13|pep-594-remove-dead-batteries-from-the-standard-library|0"
+   ]
+  }
+ },
+ {
+  "id": "q49",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/datetime|datetime.datetime.utcnow|0",
+    "3.13|library/exceptions|DeprecationWarning|0",
+    "3.13|whatsnew/3.12|pending-removal-in-python-3-14|3"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|deprecated|1",
+    "3.13|whatsnew/3.12|pending-removal-in-future-versions|1",
+    "3.13|library/datetime|datetime.datetime.utcnow|0"
+   ],
+   "hybrid": [
+    "3.13|library/datetime|datetime.datetime.utcnow|0",
+    "3.13|whatsnew/3.12|deprecated|1",
+    "3.13|library/exceptions|PendingDeprecationWarning|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|whatsnew/3.12|pending-removal-in-future-versions|1",
+    "3.13|whatsnew/3.13|pending-removal-in-future-versions|1",
+    "3.13|whatsnew/3.12|deprecated|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.12|deprecated|1",
+    "3.13|whatsnew/3.13|pending-removal-in-future-versions|1",
+    "3.13|whatsnew/3.12|pending-removal-in-future-versions|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|whatsnew/3.12|deprecated|1",
+    "3.13|library/datetime|datetime.datetime.utcnow|0",
+    "3.13|whatsnew/3.13|pending-removal-in-future-versions|1"
+   ]
+  }
+ },
+ {
+  "id": "q50",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "Every log message shows up twice",
+  "rank": {
+   "BM25": null,
+   "embeddings": 5,
+   "hybrid": 19,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/logging|logging.LogRecord.getMessage|0",
+    "3.13|library/logging|logrecord-objects|0",
+    "3.13|library/logging|logrecord-attributes|2"
+   ],
+   "embeddings": [
+    "3.13|library/logging|logging.Logger.debug|1",
+    "3.13|library/logging|logging.Logger.debug|3",
+    "3.13|library/logging|logging.setLogRecordFactory|0"
+   ],
+   "hybrid": [
+    "3.13|library/logging|logrecord-objects|0",
+    "3.13|library/logging|logging.LogRecord|1",
+    "3.13|library/logging|logging.setLogRecordFactory|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/logging|logging.Logger.propagate|1",
+    "3.13|library/logging|logging.Logger.debug|1",
+    "3.13|library/logging|logging.LogRecord|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/logging|logging.Logger.propagate|1",
+    "3.13|library/logging|logrecord-objects|0",
+    "3.13|library/logging|logging.Logger.error|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/logging|logging.Logger.propagate|1",
+    "3.13|library/logging|logrecord-objects|0",
+    "3.13|library/logging|logging.error|0"
+   ]
+  }
+ },
+ {
+  "id": "q51",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "My background task disappears before it has finished",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-task|coroutines|2",
+    "3.13|library/asyncio-task|asyncio.create_task|0"
+   ],
+   "embeddings": [
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-queue|asyncio.Queue.task_done|0",
+    "3.13|library/asyncio-task|asyncio.shield|1"
+   ],
+   "hybrid": [
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-task|coroutines|2",
+    "3.13|library/asyncio-task|asyncio.Task.cancel|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-task|asyncio.shield|1",
+    "3.13|library/asyncio-task|task-groups|2"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-task|asyncio.shield|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/asyncio-task|task-groups|2",
+    "3.13|library/asyncio-task|asyncio.create_task|1",
+    "3.13|library/asyncio-task|asyncio.shield|1"
+   ]
+  }
+ },
+ {
+  "id": "q52",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "PowerShell refuses to run Activate.ps1 because running scripts is disabled",
+  "rank": {
+   "BM25": 3,
+   "embeddings": 2,
+   "hybrid": 2,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|how-venvs-work|0",
+    "3.13|library/venv|creating-virtual-environments|4"
+   ],
+   "embeddings": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|creating-virtual-environments|4",
+    "3.13|tutorial/venv|creating-virtual-environments|1"
+   ],
+   "hybrid": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|creating-virtual-environments|4",
+    "3.13|tutorial/venv|creating-virtual-environments|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|creating-virtual-environments|4",
+    "3.13|library/venv|how-venvs-work|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|creating-virtual-environments|4",
+    "3.13|library/venv|how-venvs-work|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/venv|how-venvs-work|1",
+    "3.13|library/venv|creating-virtual-environments|4",
+    "3.13|library/venv|how-venvs-work|0"
+   ]
+  }
+ },
+ {
+  "id": "q53",
+  "version": "3.13",
+  "type": "troubleshooting",
+  "question": "All the lambdas I created in a loop return the last value",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|library/asyncio-task|asyncio.all_tasks|0"
+   ],
+   "embeddings": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|faq/programming|why-does-a-tuple-i-item-raise-an-exception-when-the-addition-works|2"
+   ],
+   "hybrid": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|library/asyncio-task|asyncio.all_tasks|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|library/asyncio-task|asyncio.all_tasks|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|library/asyncio-task|asyncio.all_tasks|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|1",
+    "3.13|faq/programming|why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result|0",
+    "3.13|library/asyncio-task|asyncio.all_tasks|0"
+   ]
+  }
+ },
+ {
+  "id": "q54",
+  "version": "3.13",
+  "type": "reference",
+  "question": "What is the difference between shutil.copy and shutil.copy2?",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 4,
+   "hybrid": 2,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/shutil|module-shutil|0",
+    "3.13|library/shutil|shutil.copy2|0",
+    "3.13|faq/library|how-do-i-copy-a-file|0"
+   ],
+   "embeddings": [
+    "3.13|library/shutil|shutil.move|1",
+    "3.13|faq/library|how-do-i-copy-a-file|0",
+    "3.13|library/shutil|shutil.copy|1"
+   ],
+   "hybrid": [
+    "3.13|faq/library|how-do-i-copy-a-file|0",
+    "3.13|library/shutil|shutil.copy2|0",
+    "3.13|library/shutil|module-shutil|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/shutil|shutil.copy2|0",
+    "3.13|library/shutil|module-shutil|0",
+    "3.13|faq/library|how-do-i-copy-a-file|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/shutil|shutil.copy2|0",
+    "3.13|library/shutil|module-shutil|0",
+    "3.13|library/shutil|platform-dependent-efficient-copy-operations|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/shutil|shutil.copy2|0",
+    "3.13|library/shutil|module-shutil|0",
+    "3.13|library/shutil|shutil.copytree|0"
+   ]
+  }
+ },
+ {
+  "id": "q55",
+  "version": "3.13",
+  "type": "reference",
+  "question": "Which argument of rmtree replaces the deprecated onerror callback?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|library/shutil|shutil.rmtree|0",
+    "3.13|whatsnew/3.12|shutil|0"
+   ],
+   "embeddings": [
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|library/shutil|shutil.rmtree|0",
+    "3.13|whatsnew/3.12|pending-removal-in-python-3-15|1"
+   ],
+   "hybrid": [
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|library/shutil|shutil.rmtree|0",
+    "3.13|whatsnew/3.12|deprecated|4"
+   ],
+   "hybrid + original reranker": [
+    "3.13|whatsnew/3.12|shutil|0",
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|whatsnew/3.12|deprecated|4"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.12|shutil|0",
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|whatsnew/3.13|pending-removal-in-future-versions|2"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/shutil|shutil.rmtree|1",
+    "3.13|whatsnew/3.12|shutil|0",
+    "3.13|whatsnew/3.13|pending-removal-in-future-versions|2"
+   ]
+  }
+ },
+ {
+  "id": "q56",
+  "version": "3.13",
+  "type": "reference",
+  "question": "Does a new virtual environment still include setuptools?",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|an-example-of-extending-envbuilder|0",
+    "3.13|whatsnew/3.12|summary-release-highlights|2"
+   ],
+   "embeddings": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|an-example-of-extending-envbuilder|4",
+    "3.13|library/venv|an-example-of-extending-envbuilder|1"
+   ],
+   "hybrid": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|an-example-of-extending-envbuilder|4",
+    "3.13|library/venv|an-example-of-extending-envbuilder|0"
+   ],
+   "hybrid + original reranker": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|venv.EnvBuilder.upgrade_dependencies|0",
+    "3.13|library/venv|an-example-of-extending-envbuilder|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|venv.EnvBuilder.upgrade_dependencies|0",
+    "3.13|whatsnew/3.12|distutils|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|whatsnew/3.12|ensurepip|0",
+    "3.13|library/venv|venv.EnvBuilder.upgrade_dependencies|0",
+    "3.13|whatsnew/3.12|distutils|0"
+   ]
+  }
+ },
+ {
+  "id": "q57",
+  "version": "3.13",
+  "type": "reference",
+  "question": "Which exception does tomllib raise for an invalid document?",
+  "rank": {
+   "BM25": 2,
+   "embeddings": 2,
+   "hybrid": 1,
+   "hybrid + original reranker": 2,
+   "hybrid + original reranker, version in text": 2,
+   "hybrid + fine-tuned reranker": 2
+  },
+  "top3": {
+   "BM25": [
+    "3.13|library/tomllib|tomllib.loads|0",
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/tomllib|tomllib.TOMLDecodeError|0"
+   ],
+   "embeddings": [
+    "3.13|library/tomllib|module-tomllib|1",
+    "3.13|library/tomllib|tomllib.TOMLDecodeError|0",
+    "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0"
+   ],
+   "hybrid": [
+    "3.13|library/tomllib|tomllib.TOMLDecodeError|0",
+    "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0",
+    "3.13|library/tomllib|module-tomllib|1"
+   ],
+   "hybrid + original reranker": [
+    "3.13|library/tomllib|tomllib.loads|0",
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.13|library/tomllib|tomllib.loads|0",
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.13|library/tomllib|tomllib.loads|0",
+    "3.13|library/tomllib|tomllib.load|0",
+    "3.13|library/asyncio-exceptions|asyncio.InvalidStateError|0"
+   ]
+  }
+ },
+ {
+  "id": "q58",
+  "version": "3.9",
+  "type": "how-to",
+  "question": "Record the packages in my environment so a colleague can install the same ones",
+  "rank": {
+   "BM25": 8,
+   "embeddings": 4,
+   "hybrid": 3,
+   "hybrid + original reranker": 5,
+   "hybrid + original reranker, version in text": 6,
+   "hybrid + fine-tuned reranker": 4
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/venv|venv.EnvBuilder.setup_scripts|0",
+    "3.9|installing/index|install-scientific-python-packages|0",
+    "3.9|tutorial/venv|managing-packages-with-pip|0"
+   ],
+   "embeddings": [
+    "3.9|distutils/introduction|a-simple-example|1",
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|library/venv|an-example-of-extending-envbuilder|2"
+   ],
+   "hybrid": [
+    "3.9|tutorial/venv|managing-packages-with-pip|1",
+    "3.9|library/venv|an-example-of-extending-envbuilder|2",
+    "3.9|tutorial/venv|managing-packages-with-pip|2"
+   ],
+   "hybrid + original reranker": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|tutorial/venv|introduction|0",
+    "3.9|library/venv|venv.EnvBuilder.setup_scripts|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|installing/index|basic-usage|0",
+    "3.9|tutorial/venv|introduction|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|tutorial/venv|managing-packages-with-pip|0",
+    "3.9|installing/index|basic-usage|0",
+    "3.9|installing/index|basic-usage|1"
+   ]
+  }
+ },
+ {
+  "id": "q59",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "Calling logging.basicConfig a second time has no effect",
+  "rank": {
+   "BM25": 1,
+   "embeddings": 1,
+   "hybrid": 1,
+   "hybrid + original reranker": 1,
+   "hybrid + original reranker, version in text": 1,
+   "hybrid + fine-tuned reranker": 1
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/asyncio-dev|debug-mode|0",
+    "3.9|library/logging|logging.Logger.debug|3"
+   ],
+   "embeddings": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/logging|logging.basicConfig|2",
+    "3.9|library/logging|logging.basicConfig|1"
+   ],
+   "hybrid": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/logging|logging.basicConfig|2",
+    "3.9|library/logging|logging.Logger.debug|3"
+   ],
+   "hybrid + original reranker": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/logging|logging.disable|0",
+    "3.9|library/asyncio-dev|debug-mode|0"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/logging|logging.Logger.debug|1",
+    "3.9|library/logging|logging.disable|0"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|library/logging|logging.basicConfig|0",
+    "3.9|library/logging|logging.Logger.debug|1",
+    "3.9|library/logging|logging.disable|0"
+   ]
+  }
+ },
+ {
+  "id": "q60",
+  "version": "3.9",
+  "type": "troubleshooting",
+  "question": "Building a large string with += in a loop is very slow",
+  "rank": {
+   "BM25": null,
+   "embeddings": 1,
+   "hybrid": 8,
+   "hybrid + original reranker": 5,
+   "hybrid + original reranker, version in text": 7,
+   "hybrid + fine-tuned reranker": 7
+  },
+  "top3": {
+   "BM25": [
+    "3.9|library/asyncio-dev|debug-mode|1",
+    "3.9|library/datetime|datetime.timedelta.total_seconds|0",
+    "3.9|library/typing|building-generic-types|0"
+   ],
+   "embeddings": [
+    "3.9|faq/programming|what-is-the-most-efficient-way-to-concatenate-many-strings-together|0",
+    "3.9|faq/programming|my-program-is-too-slow-how-do-i-speed-it-up|1",
+    "3.9|whatsnew/3.9|optimizations|0"
+   ],
+   "hybrid": [
+    "3.9|library/asyncio-dev|debug-mode|1",
+    "3.9|faq/programming|my-program-is-too-slow-how-do-i-speed-it-up|2",
+    "3.9|faq/programming|my-program-is-too-slow-how-do-i-speed-it-up|1"
+   ],
+   "hybrid + original reranker": [
+    "3.9|whatsnew/3.9|optimizations|0",
+    "3.9|whatsnew/3.9|build-changes|2",
+    "3.9|whatsnew/3.9|optimizations|1"
+   ],
+   "hybrid + original reranker, version in text": [
+    "3.9|whatsnew/3.9|optimizations|1",
+    "3.9|whatsnew/3.9|build-changes|2",
+    "3.9|library/asyncio-dev|debug-mode|1"
+   ],
+   "hybrid + fine-tuned reranker": [
+    "3.9|whatsnew/3.9|build-changes|2",
+    "3.9|library/asyncio-dev|debug-mode|1",
+    "3.9|whatsnew/3.9|optimizations|1"
+   ]
+  }
+ }
+]

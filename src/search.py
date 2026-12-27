@@ -1,10 +1,3 @@
-"""Version-aware hybrid search: BM25 + embeddings, merged by rank, then a reranker.
-
-    python src/search.py 3.13 "How do I limit how long a block of async code runs?"
-
-The version filter is applied before ranking, so a passage from the wrong version can
-never be returned. `version=None` switches the filter off; only the evaluation uses that.
-"""
 from __future__ import annotations
 
 import json
@@ -195,7 +188,7 @@ class Searcher:
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
-        sys.exit(__doc__)
+        sys.exit('Usage: python src/search.py 3.13 "your question"')
     sys.stdout.reconfigure(encoding="utf-8")
     for rank, (chunk, score) in enumerate(Searcher().search(" ".join(sys.argv[2:]), sys.argv[1]), 1):
         print(f"{rank}. [{score:.2f}] {chunk.section}\n   {chunk.url}\n   {chunk.text[:200]!r}\n")

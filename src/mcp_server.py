@@ -1,8 +1,3 @@
-"""MCP server for the versioned Python docs. Claude Code starts it from .mcp.json.
-
-The server only finds and compares passages. The client (Claude) writes the answer and
-cites the links that come with each passage.
-"""
 from __future__ import annotations
 
 import difflib
@@ -66,21 +61,50 @@ def search_documentation(
 
 # ---------------------------------------------------------------- compare_versions
 
-def section_text(searcher: Searcher, version: str, page: str, anchor: str) -> list[str]:
-    """All lines documented under one anchor. Wording that only changed in style is evened out."""
-    lines = [line for c in searcher.chunks
-             if c.version == version and c.page == page and c.anchor == anchor
-             for line in c.text.split("\n")]
-    return [re.sub(r"\bNew in version\b", "Added in version", line) for line in lines]
+def home_page(searcher: Searcher, version: str, page: str, anchor: str) -> str | None:
+    """The page that documents an anchor in one version. API entries are followed to another page."""
+    pages = [c.page for c in searcher.chunks
+             if c.version == version and anchor in c.anchors and not c.page.startswith("whatsnew/")]
+    if page in pages:
+        return page
+    # Only dotted names (asyncio.run) mean the same thing everywhere; "examples" does not.
+    return pages[0] if pages and "." in anchor else None
 
 
-def describe_change(searcher: Searcher, page: str, anchor: str, max_lines: int = 14) -> str:
-    old, new = (section_text(searcher, v, page, anchor) for v in (OLD, NEW))
+def matching_chunks(searcher: Searcher, page: str, anchor: str) -> dict[str, list[Chunk]]:
+    """The chunks to compare for one anchor, per version; empty where it is not documented.
+
+    Short API entries share a chunk, and the grouping differs between versions. So the anchors that
+    share a chunk with this one are added until both versions cover the same entries."""
+    homes = {v: home_page(searcher, v, page, anchor) for v in (OLD, NEW)}
+    pages = {p for p in homes.values() if p}
+    anchors, size = {anchor}, 0
+    found: dict[str, list[Chunk]] = {}
+    while len(anchors) > size:
+        size = len(anchors)
+        found = {v: [c for c in searcher.chunks
+                     if home and c.version == v and c.page in pages and anchors & set(c.anchors)]
+                 for v, home in homes.items()}
+        anchors.update(a for chunks in found.values() for c in chunks for a in c.anchors)
+    return found
+
+
+def section_text(chunks: list[Chunk]) -> list[str]:
+    """All lines of some chunks. Wording that only changed in style is evened out."""
+    return [re.sub(r"\bNew in version\b", "Added in version", line) for c in chunks for line in c.text.split("\n")]
+
+
+def describe_change(page: str, anchor: str, found: dict[str, list[Chunk]], max_lines: int = 14) -> str:
+    """found: the result of matching_chunks for this page and anchor."""
     name = f"{page}#{anchor}"
-    if not old:
+    if not found[OLD]:
         return f"- {name}: only in the {NEW} docs"
-    if not new:
+    if not found[NEW]:
         return f"- {name}: only in the {OLD} docs"
+    was, now = (next(c.page for c in found[v] if anchor in c.anchors) for v in (OLD, NEW))
+    if was != now:
+        name += f" (moved from {was} to {now})"
+    old, new = section_text(found[OLD]), section_text(found[NEW])
     if old == new:
         return f"- {name}: same text in both versions"
     diff = [f"{d[0]} {d[1:]}" for d in difflib.unified_diff(old, new, lineterm="", n=0)
@@ -104,7 +128,12 @@ def compare_versions(
     new = [c for c, _ in searcher.search(topic, NEW, 3, pages=reference)]
     news = [c for c, _ in searcher.search(topic, NEW, 3, pages=("whatsnew/",))]
     sections = dict.fromkeys((c.page, c.anchor) for pair in zip(new, old) for c in pair)
-    changes = "\n".join(describe_change(searcher, page, anchor) for page, anchor in sections)
+    described: dict[frozenset[str], str] = {}       # sections compared through the same chunks appear once
+    for page, anchor in sections:
+        found = matching_chunks(searcher, page, anchor)
+        key = frozenset(c.uid for chunks in found.values() for c in chunks)
+        described.setdefault(key, describe_change(page, anchor, found))
+    changes = "\n".join(described.values())
     return (f"## Python {OLD}\n\n{show(old)}\n\n## Python {NEW}\n\n{show(new, len(old) + 1)}\n\n"
             f"## Section by section\n\n{changes}\n\n"
             f"## Possibly related What's New entries (3.10 to 3.13)\n\n{show(news, len(old) + len(new) + 1)}")
@@ -129,9 +158,14 @@ def parse_error(error: str) -> tuple[str, str | None]:
 
 
 def where_documented(searcher: Searcher, name: str) -> list[str]:
-    """Versions whose indexed pages document a module, function or class."""
+    """Versions whose indexed pages document a module, function or class.
+
+    What's New is left out: its heading for a removed module has the module's name as anchor. The page
+    name counts too, because some module pages (library/typing in 3.13) have no "module-" anchor."""
     anchors = {name, f"module-{name}"}
-    return [v for v in (OLD, NEW) if any(c.version == v and anchors & set(c.anchors) for c in searcher.chunks)]
+    return [v for v in (OLD, NEW)
+            if any(c.version == v and not c.page.startswith("whatsnew/")
+                   and (c.page == f"library/{name}" or anchors & set(c.anchors)) for c in searcher.chunks)]
 
 
 @server.tool(annotations=READ_ONLY)

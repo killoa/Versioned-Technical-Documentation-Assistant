@@ -1,19 +1,3 @@
-"""Fine-tune the reranker on questions about these docs. Same command on CPU and GPU.
-
-    python src/train_reranker.py --time-check        measure speed on this machine, train nothing
-    python src/train_reranker.py                     settings that suit a laptop CPU
-    python src/train_reranker.py --epochs 3 --batch 16 --max-length 384      for the RTX 4060
-
-How it works
-  The model reads a question together with ONE passage and outputs one number: how well they match.
-  Each training example is a group: a question, its right passage and four wrong ones. We score all
-  five and use softmax cross-entropy, which pushes the right passage's score above the others.
-  The starting point already knows general web search (MS MARCO), so a small learning rate and few
-  epochs are enough. Too much training would make it forget what it knew.
-
-  After each epoch we score validation questions about sections that are not in the training part.
-  The best epoch is kept. The 60 evaluation questions are never used here.
-"""
 from __future__ import annotations
 
 import argparse
@@ -163,7 +147,7 @@ def time_check(trainer: Trainer, train: list[dict], steps: int = 6) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description="Fine-tune the reranker on questions about these docs.")
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--batch", type=int, default=8, help="questions per step; each brings 5 passages")
     parser.add_argument("--lr", type=float, default=2e-5)
